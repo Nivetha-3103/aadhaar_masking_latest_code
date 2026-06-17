@@ -1,0 +1,164 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[sp_get_month_wise_details]    Script Date: 10/28/2025 10:33:30 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+ALTER PROCEDURE [dbo].[sp_get_month_wise_details]
+    @fromDate DATE,
+    @toDate DATE,
+    @filterType NVARCHAR(50) = 'all'   -- valid: 'all', 'claim', 'proposal', 'others', 'policy'
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    WITH Dates AS (
+        -- This remains the base for all dates where any document was uploaded
+        SELECT DISTINCT CAST(UploadDate AS DATE) AS [Date]
+        FROM documents
+        WHERE CAST(UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND ClaimNumber IS NULL AND ProposalNumber IS NULL AND PolicyNumber IS NULL)
+          )
+    )
+    SELECT
+        CONVERT(VARCHAR(10), d.[Date], 120) AS [Date],
+        ISNULL(v.OmniDocsViewCount, 0) AS OmniDocsViewCount,
+        ISNULL(dl.OmniDocsDownloadCount, 0) AS OmniDocsDownloadCount,
+        ISNULL(id.IdentificationCount, 0) AS IdentificationCount,
+        ISNULL(m.MaskingCount, 0) AS MaskingCount,
+        ISNULL(o.OutputCount, 0) AS OutputCount,
+        ISNULL(u.UploadCount, 0) AS UploadCount,
+        ISNULL(ld.LocalDeleteCount, 0) AS LocalDeleteCount
+    FROM Dates d
+    -- OmniDocsViewCount (Original logic: Counts rows in documents table)
+    LEFT JOIN (
+        SELECT CAST(UploadDate AS DATE) AS [Date], COUNT(*) AS OmniDocsViewCount
+        FROM documents
+        WHERE CAST(UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND ClaimNumber IS NULL AND ProposalNumber IS NULL AND PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(UploadDate AS DATE)
+    ) v ON d.[Date] = v.[Date]
+    -- OmniDocsDownloadCount (Original logic: Counts rows in documents table with DownloadStatus='downloaded')
+    LEFT JOIN (
+        SELECT CAST(UploadDate AS DATE) AS [Date], COUNT(*) AS OmniDocsDownloadCount
+        FROM documents
+        WHERE CAST(UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(DownloadStatus) = 'downloaded'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND ClaimNumber IS NULL AND ProposalNumber IS NULL AND PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(UploadDate AS DATE)
+    ) dl ON d.[Date] = dl.[Date]
+    -- IdentificationCount (UPDATED: Counts files/operations with 'aadhar found')
+    LEFT JOIN (
+        SELECT 
+            CAST(d.UploadDate AS DATE) AS [Date], 
+            COUNT(ed.fileId) AS IdentificationCount -- Count file/operation, not distinct document
+        FROM documents d
+        INNER JOIN files f ON d.documentindex = f.documentindex
+        INNER JOIN extractionDetails ed ON f.id = ed.fileId
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(ed.maskingStatus) = 'aadhar found'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(d.UploadDate AS DATE)
+    ) id ON d.[Date] = id.[Date]
+    -- MaskingCount (UPDATED: Counts files/operations with 'completed' processingStatus)
+    LEFT JOIN (
+        SELECT 
+            CAST(d.UploadDate AS DATE) AS [Date], 
+            COUNT(ed.fileId) AS MaskingCount -- Count file/operation, not distinct document
+        FROM documents d
+        INNER JOIN files f ON d.documentindex = f.documentindex
+        INNER JOIN extractionDetails ed ON f.id = ed.fileId
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(ed.processingStatus) = 'completed'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(d.UploadDate AS DATE)
+    ) m ON d.[Date] = m.[Date]
+    -- OutputCount (UPDATED: Counts files/operations with 'completed' outputFilePrepration)
+    LEFT JOIN (
+        SELECT 
+            CAST(d.UploadDate AS DATE) AS [Date], 
+            COUNT(ed.fileId) AS OutputCount -- Count file/operation, not distinct document
+        FROM documents d
+        INNER JOIN files f ON d.documentindex = f.documentindex
+        INNER JOIN extractionDetails ed ON f.id = ed.fileId
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(ed.outputFilePrepration) = 'completed'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(d.UploadDate AS DATE)
+    ) o ON d.[Date] = o.[Date]
+    -- UploadCount (UPDATED: Counts files with 'completed' Upload_Status)
+    LEFT JOIN (
+        SELECT 
+            CAST(d.UploadDate AS DATE) AS [Date], 
+            COUNT(f.id) AS UploadCount -- Count files, not distinct document
+        FROM documents d
+        INNER JOIN files f ON d.documentindex = f.documentindex
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(f.Upload_Status) = 'completed'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(d.UploadDate AS DATE)
+    ) u ON d.[Date] = u.[Date]
+    -- LocalDeleteCount (UPDATED: Counts files with 'completed' processing_status AND DeleteStatus)
+    LEFT JOIN (
+        SELECT 
+            CAST(d.UploadDate AS DATE) AS [Date], 
+            COUNT(f.id) AS LocalDeleteCount -- Count files, not distinct document
+        FROM documents d
+        INNER JOIN files f ON d.documentindex = f.documentindex
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND LOWER(f.processing_status) = 'completed' 
+          AND LOWER(f.DeleteStatus) = 'completed'
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          )
+        GROUP BY CAST(d.UploadDate AS DATE)
+    ) ld ON d.[Date] = ld.[Date]
+    ORDER BY d.[Date];
+END;

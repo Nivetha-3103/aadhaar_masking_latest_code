@@ -1,0 +1,344 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[sp_get_dashboard_metric_updated]    Script Date: 10/28/2025 10:31:43 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+ALTER    PROCEDURE [dbo].[sp_get_dashboard_metric_updated]
+    @from_date DATE = NULL,
+    @to_date   DATE = NULL,
+	@filterType  NVARCHAR(10) = 'all'
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @from_date IS NULL SET @from_date = GETDATE();
+    IF @to_date   IS NULL SET @to_date   = @from_date;
+
+	CREATE TABLE #FilteredDocuments (
+        documentId     INT,
+        DownloadStatus NVARCHAR(100),
+        FileExtension  NVARCHAR(50),
+        UploadDate     DATE
+    );
+
+    IF @filterType = 'all'
+    BEGIN
+        INSERT INTO #FilteredDocuments
+        SELECT
+            d.documentindex,
+            d.DownloadStatus,
+            RIGHT(d.FileExtension, 50),
+            d.UploadDate
+        FROM dbo.documents AS d
+        WHERE CAST(d.UploadDate AS date) BETWEEN @from_date AND @to_date;
+    END
+    ELSE IF @filterType = 'claim'
+    BEGIN
+        INSERT INTO #FilteredDocuments
+        SELECT
+            d.documentindex,
+            d.DownloadStatus,
+            RIGHT(d.FileExtension, 50),
+            d.UploadDate
+        FROM dbo.documents AS d
+        WHERE CAST(d.UploadDate AS date) BETWEEN @from_date AND @to_date
+          AND d.ClaimNumber IS NOT NULL;
+    END
+    ELSE IF @filterType = 'proposal'
+    BEGIN
+        INSERT INTO #FilteredDocuments
+        SELECT
+            d.documentindex,
+            d.DownloadStatus,
+            RIGHT(d.FileExtension, 50),
+            d.UploadDate
+        FROM dbo.documents AS d
+        WHERE CAST(d.UploadDate AS date) BETWEEN @from_date AND @to_date
+          AND d.ProposalNumber IS NOT NULL;
+    END
+	ELSE IF @filterType = 'others'
+    BEGIN
+        INSERT INTO #FilteredDocuments
+        SELECT
+            d.documentindex,
+            d.DownloadStatus,
+            RIGHT(d.FileExtension, 50),
+            d.UploadDate
+        FROM dbo.documents AS d
+        WHERE CAST(d.UploadDate AS date) BETWEEN @from_date AND @to_date
+          AND d.ProposalNumber IS NULL AND d.ClaimNumber IS NULL;
+    END
+
+    SELECT
+        f.id,
+        f.file_name,
+		f.processing_status,
+        f.Upload_Status,
+        f.DeleteStatus
+    INTO #FilteredFiles
+    FROM dbo.files AS f
+    JOIN #FilteredDocuments AS d
+        ON f.documentindex = d.documentId
+    WHERE CAST(f.uploaded_at AS DATE) BETWEEN @from_date AND @to_date;
+
+    SELECT
+        ed.orginalFileName,
+        ed.maskingStatus,
+        ed.processingStatus,
+        ed.outputFilePrepration,
+        ed.purgedStatus
+    INTO #FilteredExtractions
+    FROM dbo.extractionDetails AS ed
+    JOIN #FilteredFiles       AS ff
+        ON ed.fileId = ff.id;
+
+    DECLARE @Metrics TABLE
+    (
+        MetricKey   NVARCHAR(200),
+        MetricValue NVARCHAR(200)
+    );
+
+    INSERT INTO @Metrics
+    SELECT 'TotalDocumentCount', COUNT(*) FROM #FilteredDocuments;
+
+    INSERT INTO @Metrics
+    SELECT 'TotalFileCount',     COUNT(*) FROM #FilteredFiles;
+
+    INSERT INTO @Metrics
+    SELECT 'TotalExtractionCount', COUNT(*) FROM #FilteredExtractions;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('DownloadStatus.', s.DownloadStatus),
+           COUNT(d.DownloadStatus)
+    FROM (VALUES ('Yet to download'),
+                 ('In progress'),
+                 ('Downloaded'),
+                 ('Failed')) AS s(DownloadStatus)
+    LEFT JOIN #FilteredDocuments AS d
+        ON LOWER(d.DownloadStatus) = LOWER(s.DownloadStatus)
+    GROUP BY s.DownloadStatus;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('DocumentExt.', FileExtension),
+           COUNT(*)
+    FROM #FilteredDocuments
+    GROUP BY FileExtension;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('FileExt.', RIGHT(file_name,
+                     CHARINDEX('.', REVERSE(file_name)) - 1)),
+           COUNT(*)
+    FROM #FilteredFiles
+    WHERE file_name LIKE '%.%'
+    GROUP BY RIGHT(file_name, CHARINDEX('.', REVERSE(file_name)) - 1);
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('UploadStatus.', s.Upload_Status),
+           COUNT(f.Upload_Status)
+    FROM (VALUES ('Yet to start'),
+                 ('In progress'),
+                 ('Completed'),
+                 ('Failed')) AS s(Upload_Status)
+    LEFT JOIN #FilteredFiles AS f
+        ON LOWER(f.Upload_Status) = LOWER(s.Upload_Status)
+    GROUP BY s.Upload_Status;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('DeleteStatus.', s.DeleteStatus),
+           COUNT(f.DeleteStatus)
+    FROM (VALUES ('Yet to start'),
+                 ('In progress'),
+				 ('Failed'),
+                 ('Completed')) AS s(DeleteStatus)
+    LEFT JOIN #FilteredFiles AS f
+        ON LOWER(f.DeleteStatus) = LOWER(s.DeleteStatus)
+    GROUP BY s.DeleteStatus;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('ExtractionExt.',
+                  LOWER(RIGHT(ed.orginalFileName,
+                       CHARINDEX('.', REVERSE(ed.orginalFileName)) - 1))),
+           COUNT(*)
+    FROM #FilteredExtractions AS ed
+    WHERE ed.orginalFileName LIKE '%.%'
+    GROUP BY LOWER(RIGHT(ed.orginalFileName,
+                       CHARINDEX('.', REVERSE(ed.orginalFileName)) - 1));
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('IdentificationStatus.', s.Identification_Status),
+           COUNT(ex.maskingStatus)
+    FROM (VALUES ('Yet to start'),
+                 ('In progress'),
+                 ('Aadhar found'),
+                 ('Aadhar not found'),
+                 ('Failed')) AS s(Identification_Status)
+    LEFT JOIN #FilteredExtractions AS ex
+        ON LOWER(ex.maskingStatus) = LOWER(s.Identification_Status)
+    GROUP BY s.Identification_Status;
+
+	INSERT INTO @Metrics
+    SELECT 'TotalIdentificationCount', COUNT(*) FROM #FilteredExtractions
+	WHERE LOWER(maskingStatus) = 'aadhar found';
+
+	INSERT INTO @Metrics
+    SELECT 'TotalMaskingCount', COUNT(*) FROM #FilteredExtractions
+	WHERE LOWER(processingStatus) = 'completed';
+
+	INSERT INTO @Metrics
+    SELECT 'TotalOutputCount', COUNT(*) FROM #FilteredExtractions
+	WHERE LOWER(outputFilePrepration) = 'completed';
+
+	INSERT INTO @Metrics
+    SELECT 'TotalPurgedCount', COUNT(*) FROM #FilteredExtractions
+	WHERE LOWER(purgedStatus) = 'purged';
+
+	INSERT INTO @Metrics
+    SELECT 'TotalUploadCount', COUNT(*) FROM #FilteredFiles
+	WHERE LOWER(processing_status) = 'completed';
+
+	INSERT INTO @Metrics
+    SELECT 'TotalDeleteCount', COUNT(*) FROM #FilteredFiles
+	WHERE LOWER(processing_status) = 'completed';
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('MaskingStatus.', s.displayStatus),
+           COUNT(ex.processingStatus)
+    FROM (VALUES ('Yet to start','Yet to start'),
+                 ('In Process','In progress'),
+                 ('Completed','Aadhaar Found'),
+				 ('Aadhaar Not Found','Aadhaar Not Found'),
+                 ('Failed','Failed')) AS s(actualStatus, displayStatus)
+    LEFT JOIN #FilteredExtractions AS ex
+        ON LOWER(ex.processingStatus) = LOWER(s.actualStatus)
+    GROUP BY s.displayStatus;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('OutputStatus.', s.displayStatus),
+           COUNT(ex.outputFilePrepration)
+    FROM (VALUES ('Yet to start','Yet to start'),
+                 ('In progress','In progress'),
+                 ('Completed','Completed'),
+                 ('Failed','Failed')) AS s(actualStatus, displayStatus)
+    LEFT JOIN #FilteredExtractions AS ex
+        ON LOWER(ex.outputFilePrepration) = LOWER(s.actualStatus)
+    GROUP BY s.displayStatus;
+
+    INSERT INTO @Metrics (MetricKey, MetricValue)
+    SELECT CONCAT('PurgedStatus.', s.displayStatus),
+           COUNT(ex.purgedStatus)
+    FROM (VALUES ('Yet to start','Yet to start'),
+                 ('In progress','In progress'),
+                 ('Purged','Purged'),
+                 ('Not Purged','Not Purged'),
+                 ('Failed','Failed')) AS s(actualStatus, displayStatus)
+    LEFT JOIN #FilteredExtractions AS ex
+        ON LOWER(ex.purgedStatus) = LOWER(s.actualStatus)
+    GROUP BY s.displayStatus;
+    
+	INSERT INTO @Metrics (MetricKey, MetricValue)
+	 SELECT 'ProcessingTime‑Avg',
+		ROUND(AVG(CAST(f.processing_time as DECIMAL(10,3))), 2)
+	 FROM dbo.files AS f
+	 JOIN #FilteredDocuments AS d
+	  ON f.documentindex = d.documentId
+	 WHERE f.processing_time IS NOT NULL;
+
+	  INSERT INTO @Metrics (MetricKey, MetricValue)
+	  SELECT 'ExtractionProcessingTime‑Avg',
+		 ROUND(CAST(AVG(CAST(PARSENAME(REPLACE(ed.extractionProcessingTime, ':', '.'),1) as BIGINT)+
+		 CAST(PARSENAME(REPLACE(ed.extractionProcessingTime, ':', '.'),2) as INT) * 1000000 +
+		 CAST(PARSENAME(REPLACE(ed.extractionProcessingTime, ':', '.'),3) as INT) * 60 * 1000000 +
+		 CAST(PARSENAME(REPLACE(ed.extractionProcessingTime, ':', '.'),4) as INT) * 360 * 1000000 
+		 ) as DECIMAL(18,6))/1000000.0, 2)
+	 FROM dbo.extractionDetails AS ed
+	 JOIN #FilteredFiles AS ff ON ed.fileId = ff.id
+	 WHERE ed.extractionProcessingTime IS NOT NULL;
+
+	  INSERT INTO @Metrics (MetricKey, MetricValue)
+	 SELECT 'IdentificationProcessingTime‑Avg',
+		ROUND(AVG(CAST(ed.identificationProcessingTime as DECIMAL(10,3))), 2)
+	 FROM dbo.extractionDetails AS ed
+	 JOIN #FilteredFiles AS ff ON ed.fileId = ff.id
+	 WHERE ed.identificationProcessingTime IS NOT NULL;
+
+	 INSERT INTO @Metrics (MetricKey, MetricValue)
+	 SELECT 'MaskingProcessingTime‑Avg',
+		ROUND(AVG(CAST(ed.maskingProcessTime as DECIMAL(10,3))), 2)
+	 FROM dbo.extractionDetails AS ed
+	 JOIN #FilteredFiles AS ff ON ed.fileId = ff.id
+	 WHERE ed.maskingProcessTime IS NOT NULL;
+
+	 INSERT INTO @Metrics (MetricKey, MetricValue)
+	 SELECT 'OutputProcessingTime‑Avg',
+		ROUND(AVG(CAST(ed.outputProcessingTime as DECIMAL(10,3))), 2)
+	 FROM dbo.extractionDetails AS ed
+	 JOIN #FilteredFiles        AS ff ON ed.fileId = ff.id
+	 WHERE ed.outputProcessingTime IS NOT NULL;
+
+	DECLARE @extList TABLE (ext NVARCHAR(10));
+	INSERT INTO @extList (ext)
+	VALUES ('png'), ('jpg'), ('jpeg'), ('tif'), ('tiff'),
+		   ('msg'), ('zip'), ('7z'), ('rar'), ('pdf'), ('gif');
+
+	INSERT INTO @Metrics (MetricKey, MetricValue)
+	SELECT 
+		CONCAT('ExtSummary.', el.ext),
+		--CAST(ISNULL(f.file_count, 0) AS FLOAT) + CAST(ISNULL(e.extraction_count, 0) AS FLOAT)/10000 -- dummy float, original string kept as comment
+		-- Use below if you want string instead of float in MetricValue (would need schema change)
+		CAST(ISNULL(f.file_count, 0) AS VARCHAR) + ' [' + CAST(ISNULL(e.extraction_count, 0) AS VARCHAR) + ']'
+	FROM @extList el
+	LEFT JOIN (
+		SELECT 
+			LOWER(RIGHT(file_name, CHARINDEX('.', REVERSE(file_name)) - 1)) AS ext,
+			COUNT(*) AS file_count
+		FROM #FilteredFiles
+		WHERE file_name LIKE '%.%'
+		GROUP BY LOWER(RIGHT(file_name, CHARINDEX('.', REVERSE(file_name)) - 1))
+	) f ON f.ext = el.ext
+	LEFT JOIN (
+		SELECT 
+			LOWER(RIGHT(
+				CASE 
+					WHEN orginalFileName IS NOT NULL AND orginalFileName != '' 
+						THEN orginalFileName 
+					ELSE '' 
+				END, 
+				CHARINDEX('.', REVERSE(
+					CASE 
+						WHEN orginalFileName IS NOT NULL AND orginalFileName != '' 
+							THEN orginalFileName 
+						ELSE '' 
+					END)) - 1
+			)) AS ext,
+			COUNT(*) AS extraction_count
+		FROM #FilteredExtractions
+		WHERE (orginalFileName IS NOT NULL AND orginalFileName LIKE '%.%')
+		GROUP BY LOWER(RIGHT(
+			CASE 
+				WHEN orginalFileName IS NOT NULL AND orginalFileName != '' 
+					THEN orginalFileName 
+				ELSE '' 
+			END, 
+			CHARINDEX('.', REVERSE(
+				CASE 
+					WHEN orginalFileName IS NOT NULL AND orginalFileName != '' 
+						THEN orginalFileName 
+					ELSE '' 
+			END)) - 1)
+		)
+	) e ON e.ext = el.ext;
+
+
+    SELECT MetricKey,
+           MetricValue
+    FROM   @Metrics
+    ORDER  BY MetricKey;
+
+    DROP TABLE IF EXISTS #FilteredDocuments,
+                         #FilteredFiles,
+                         #FilteredExtractions;
+END
+
+

@@ -1,0 +1,17 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[master_document]    Script Date: 10/28/2025 11:12:15 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[master_document](
+	[DocumentId] [int] NULL,
+	[Name] [nvarchar](1000) NULL
+) ON [PRIMARY]
+
+GO
+

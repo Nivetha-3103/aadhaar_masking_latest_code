@@ -1,0 +1,57 @@
+.page_404 {
+  padding: 40px 0;
+  background: #fff;
+  font-family: "Arvo", serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container404 {
+  position: relative;
+  width: 850px;
+  height: 550px;
+  background: #fff;
+  margin: 20px;
+  overflow: hidden;
+}
+
+.four_zero_four_bg {
+  background-image: url("../assets/images/image/GIF/NotFound.gif");
+  height: 400px;
+  background-position: center;
+  background-size: cover;
+}
+
+.four_zero_four_bg1 {
+  background-image: url("../assets/images/image/SVG/unauthorized.svg");
+  height: 400px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.four_zero_four_bg h1 {
+  font-size: 80px;
+  color: #000;
+}
+
+.contant_box_404 {
+  margin-top: -50px;
+}
+
+.contant_box_404 h3 {
+  font-size: 30px;
+}
+
+.link_404 {
+  color: #fff !important;
+  font-weight: bolder;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #c5201a, #c5201a);
+  margin: 20px 0;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 5px;
+}

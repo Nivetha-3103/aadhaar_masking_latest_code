@@ -1,0 +1,62 @@
+2025-07-29 12:39:14,746 - INFO - main.py:46 - Starting the process...
+2025-07-29 12:39:14,760 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:14,767 - INFO - main.py:40 - Memory usage is normal (10.3%).
+2025-07-29 12:39:14,772 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:14,773 - INFO - main.py:65 - Configured DOWNLOAD_LIMIT: 1499, SQL_VIEW_LIMIT: 100
+2025-07-29 12:39:14,779 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:14,901 - INFO - main.py:69 - Today's downloaded count (from DB): 102985
+2025-07-29 12:39:14,901 - INFO - main.py:72 - Daily download limit (1499) already met or exceeded (102985). No further downloads for today.
+2025-07-29 12:39:14,907 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:15,073 - INFO - main.py:88 - Today's processed count: 11
+2025-07-29 12:39:15,073 - INFO - main.py:91 - Remaining items to process to reach limit: 1488
+2025-07-29 12:39:15,073 - INFO - main.py:97 - Processing batch 1. Remaining to process: 1488
+2025-07-29 12:39:15,080 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:15,270 - INFO - main.py:122 - Calculated batch size for export: 100
+2025-07-29 12:39:15,277 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 12:39:15,620 - INFO - sql_server_handler.py:276 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-29_12-39-15.xlsx
+2025-07-29 12:39:15,621 - INFO - main.py:131 - Running batch files...
+2025-07-29 12:39:15,621 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-29 12:39:16,585 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-29 12:39:16,593 - WARNING - sql_server_handler.py:308 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-29 12:39:16,593 - INFO - main.py:177 - Process finished.
+2025-07-29 12:39:16,593 - INFO - main.py:179 - Total Execution Time: 1.8472483158111572 seconds
+2025-07-29 16:33:28,561 - INFO - main.py:46 - Starting the process...
+2025-07-29 16:33:28,575 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:28,578 - INFO - main.py:40 - Memory usage is normal (10.3%).
+2025-07-29 16:33:28,583 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:28,584 - INFO - main.py:65 - Configured DOWNLOAD_LIMIT: 1499, SQL_VIEW_LIMIT: 100
+2025-07-29 16:33:28,589 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:28,688 - INFO - main.py:69 - Today's downloaded count (from DB): 102985
+2025-07-29 16:33:28,688 - INFO - main.py:72 - Daily download limit (1499) already met or exceeded (102985). No further downloads for today.
+2025-07-29 16:33:28,694 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:28,879 - INFO - main.py:88 - Today's processed count: 11
+2025-07-29 16:33:28,879 - INFO - main.py:91 - Remaining items to process to reach limit: 1488
+2025-07-29 16:33:28,879 - INFO - main.py:97 - Processing batch 1. Remaining to process: 1488
+2025-07-29 16:33:28,886 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:29,026 - INFO - main.py:122 - Calculated batch size for export: 100
+2025-07-29 16:33:29,031 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 16:33:29,320 - INFO - sql_server_handler.py:276 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-29_16-33-29.xlsx
+2025-07-29 16:33:29,321 - INFO - main.py:131 - Running batch files...
+2025-07-29 16:33:29,322 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-29 16:33:30,228 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-29 16:33:30,237 - WARNING - sql_server_handler.py:308 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-29 16:33:30,237 - INFO - main.py:177 - Process finished.
+2025-07-29 16:33:30,237 - INFO - main.py:179 - Total Execution Time: 1.6742150783538818 seconds
+2025-07-29 18:01:20,148 - INFO - main.py:46 - Starting the process...
+2025-07-29 18:01:20,164 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,169 - INFO - main.py:40 - Memory usage is normal (10.3%).
+2025-07-29 18:01:20,175 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,178 - INFO - main.py:65 - Configured DOWNLOAD_LIMIT: 1000, SQL_VIEW_LIMIT: 100
+2025-07-29 18:01:20,185 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,247 - INFO - main.py:69 - Today's downloaded count (from DB): 102985
+2025-07-29 18:01:20,247 - INFO - main.py:72 - Daily download limit (1000) already met or exceeded (102985). No further downloads for today.
+2025-07-29 18:01:20,255 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,315 - INFO - main.py:88 - Today's processed count: 11
+2025-07-29 18:01:20,315 - INFO - main.py:91 - Remaining items to process to reach limit: 989
+2025-07-29 18:01:20,315 - INFO - main.py:97 - Processing batch 1. Remaining to process: 989
+2025-07-29 18:01:20,322 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,369 - INFO - main.py:122 - Calculated batch size for export: 100
+2025-07-29 18:01:20,375 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-29 18:01:20,676 - INFO - sql_server_handler.py:276 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-29_18-01-20.xlsx
+2025-07-29 18:01:20,677 - INFO - main.py:177 - Process finished.
+2025-07-29 18:01:20,677 - INFO - main.py:179 - Total Execution Time: 0.5285511016845703 seconds

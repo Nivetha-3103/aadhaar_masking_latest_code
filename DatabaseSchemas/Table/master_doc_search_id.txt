@@ -1,0 +1,22 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[master_doc_search_id]    Script Date: 10/28/2025 11:11:36 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[master_doc_search_id](
+	[DocSearchParamId] [int] NULL,
+	[IndexId] [int] NULL,
+	[Description] [nvarchar](50) NULL,
+	[DataDefIndex] [int] NULL,
+	[DataDefName] [nvarchar](50) NULL,
+	[indexType] [nvarchar](50) NULL,
+	[indexValue] [int] NULL
+) ON [PRIMARY]
+
+GO
+

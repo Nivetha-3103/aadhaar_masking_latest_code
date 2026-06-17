@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+python-dotenv
+SQLAlchemy
+py7zr
+rarfile
+extract_msg
+PyPDF2
+pyodbc

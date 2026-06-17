@@ -1,0 +1,9 @@
+2025-07-29 10:21:23,119 - INFO - Starting the process...
+2025-07-29 10:37:43,389 - INFO - Process started
+2025-07-29 10:37:43,431 - INFO - Memory usage is high (89.2%). Taking action...
+2025-07-29 10:37:43,435 - INFO - No Pending Records found
+2025-07-29 10:38:33,703 - INFO - Process started
+2025-07-29 10:38:33,743 - INFO - Memory usage is high (89.2%). Taking action...
+2025-07-29 16:31:16,289 - INFO - Process started
+2025-07-29 16:31:16,326 - INFO - Memory usage is normal (10.3%).
+2025-07-29 16:31:16,327 - INFO - No Pending Records found

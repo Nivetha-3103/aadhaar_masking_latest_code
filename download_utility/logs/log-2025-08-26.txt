@@ -1,0 +1,64 @@
+2025-08-26 13:22:51,927 - INFO - main.py:47 - Starting the process...
+2025-08-26 13:22:52,432 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:22:52,436 - INFO - main.py:41 - Memory usage is normal (16.6%).
+2025-08-26 13:22:52,443 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:22:52,445 - INFO - main.py:66 - Configured DOWNLOAD_LIMIT: 2000, SQL_VIEW_LIMIT: 1000
+2025-08-26 13:22:52,451 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:22:52,478 - INFO - main.py:70 - Today's processed count: 1512
+2025-08-26 13:22:52,478 - INFO - main.py:73 - Remaining items to process to reach limit: 488
+2025-08-26 13:22:52,478 - INFO - main.py:79 - Processing batch 1. Remaining to process: 488
+2025-08-26 13:22:52,478 - INFO - main.py:93 - Calculated batch size for export: 488
+2025-08-26 13:22:52,478 - INFO - main.py:98 - Attempt 1 of 3
+2025-08-26 13:22:52,484 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:22:52,839 - INFO - sql_server_handler.py:277 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-08-26_13-22-52.xlsx
+2025-08-26 13:22:52,871 - INFO - main.py:106 - Running batch files...
+2025-08-26 13:22:52,871 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-08-26 13:22:53,771 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-08-26 13:22:53,928 - WARNING - sql_server_handler.py:372 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-08-26 13:22:53,929 - INFO - main.py:159 - Process finished.
+2025-08-26 13:22:53,929 - INFO - main.py:161 - Total Execution Time: 2.0013673305511475 seconds
+2025-08-26 13:27:00,618 - INFO - main.py:47 - Starting the process...
+2025-08-26 13:27:01,512 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:01,533 - INFO - main.py:41 - Memory usage is normal (16.6%).
+2025-08-26 13:27:01,606 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:01,742 - INFO - main.py:66 - Configured DOWNLOAD_LIMIT: 2000, SQL_VIEW_LIMIT: 1000
+2025-08-26 13:27:01,768 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:02,049 - INFO - main.py:70 - Today's processed count: 1512
+2025-08-26 13:27:02,049 - INFO - main.py:73 - Remaining items to process to reach limit: 488
+2025-08-26 13:27:02,049 - INFO - main.py:79 - Processing batch 1. Remaining to process: 488
+2025-08-26 13:27:02,049 - INFO - main.py:93 - Calculated batch size for export: 488
+2025-08-26 13:27:02,050 - INFO - main.py:98 - Attempt 1 of 3
+2025-08-26 13:27:02,508 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:03,285 - INFO - sql_server_handler.py:277 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-08-26_13-27-03.xlsx
+2025-08-26 13:27:03,350 - INFO - main.py:106 - Running batch files...
+2025-08-26 13:27:03,351 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-08-26 13:27:04,224 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-08-26 13:27:04,386 - WARNING - sql_server_handler.py:372 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-08-26 13:27:04,386 - WARNING - main.py:126 - No CSV file found in SUCCESS_FOLDER after batch processing.
+2025-08-26 13:27:07,386 - INFO - main.py:98 - Attempt 2 of 3
+2025-08-26 13:27:07,476 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:08,147 - INFO - sql_server_handler.py:277 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-08-26_13-27-08.xlsx
+2025-08-26 13:27:08,515 - INFO - main.py:106 - Running batch files...
+2025-08-26 13:27:08,516 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-08-26 13:27:09,437 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-08-26 13:27:09,620 - WARNING - sql_server_handler.py:372 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-08-26 13:27:09,621 - WARNING - main.py:126 - No CSV file found in SUCCESS_FOLDER after batch processing.
+2025-08-26 13:27:12,621 - INFO - main.py:98 - Attempt 3 of 3
+2025-08-26 13:27:13,019 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:13,144 - INFO - sql_server_handler.py:277 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-08-26_13-27-13.xlsx
+2025-08-26 13:27:13,145 - INFO - main.py:106 - Running batch files...
+2025-08-26 13:27:13,145 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-08-26 13:27:14,107 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-08-26 13:27:14,298 - WARNING - sql_server_handler.py:372 - No CSV files found in folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-08-26 13:27:14,299 - WARNING - main.py:126 - No CSV file found in SUCCESS_FOLDER after batch processing.
+2025-08-26 13:27:14,299 - ERROR - main.py:132 - No CSV file after 3 attempts. Marking batch failed.
+2025-08-26 13:27:14,314 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:20,448 - INFO - sql_server_handler.py:339 - Batch 1: Updated 488 records to 'Failed'.
+2025-08-26 13:27:20,454 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:20,470 - INFO - main.py:143 - After batch 1, today's processed count: 1512. Remaining: 488
+2025-08-26 13:27:20,476 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:20,486 - INFO - main.py:147 - Remaining items to process, but no more pending records in View. Exiting batch processing loop.
+2025-08-26 13:27:20,486 - INFO - main.py:151 - Process completed successfully.
+2025-08-26 13:27:20,493 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-08-26 13:27:20,502 - INFO - main.py:159 - Process finished.
+2025-08-26 13:27:20,503 - INFO - main.py:161 - Total Execution Time: 19.8841814994812 seconds

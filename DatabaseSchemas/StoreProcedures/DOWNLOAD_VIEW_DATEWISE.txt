@@ -1,0 +1,96 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[DOWNLOAD_VIEW_DATEWISE]    Script Date: 10/28/2025 10:13:10 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+-- =============================================
+-- Author:		<Author,,Name>
+-- Create date: <Create Date,,>
+-- Description:	<Description,,>
+-- =============================================
+ALTER PROCEDURE [dbo].[DOWNLOAD_VIEW_DATEWISE]
+
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+
+	DECLARE @CurrentDate DATE = CAST(GETDATE() as DATE);
+	DECLARE @CurrentDateT DATETIME = CAST(GETDATE() as datetime);
+	DECLARE @DateToUse DATE;
+	DECLARE @COUNT INT;
+
+
+	IF NOT EXISTS (
+		SELECT 1 FROM Document_Download_Status
+		WHERE CAST(Extract_Date as Date) = @CurrentDate
+		)
+	BEGIN
+		SELECT @COUNT = count(*)  From [10.21.42.36].[abhiprod].[dbo].[DocumentDetailsView]
+		Where CAST(UploadDate as DATE) = @CurrentDate  and CAST(UploadDate as datetime) >= CAST(CAST(DATEADD(DAY,-1,GETDATE()) as DATE) as DATETIME) + '00:00:00' 
+		and CAST(UploadDate as datetime) <= CAST(CAST(DATEADD(DAY,-1,GETDATE()) as DATE) as DATETIME) + '23:59:59' ;
+		IF @COUNT > 0
+		BEGIN
+			Select *,'Yet to Download' as [DownloadStatus], 0 as [ProcessingCount], null as [DownloadOn], @CurrentDateT as [CreatedOn], UploadDate as [OriginalUploadDate]
+			From [10.21.42.36].[abhiprod].[dbo].[DocumentDetailsView]
+			Where CAST(UploadDate as DATE) = @CurrentDate and CAST(UploadDate as datetime) >= CAST(CAST(DATEADD(DAY,-1,GETDATE()) as DATE) as DATETIME) + '00:00:00' 
+			and CAST(UploadDate as datetime) <= CAST(CAST(DATEADD(DAY,-1,GETDATE()) as DATE) as DATETIME) + '23:59:59' ;
+
+			INSERT INTO Document_Download_Status (Extract_Date, Extract_Status) VALUES 
+			(CONVERT(NVARCHAR(10), @CurrentDate,120), 'Pending');
+
+			UPDATE documents SET FileExtension = LTRIM(RTRIM(FileExtension))
+			WHERE FileExtension IS NOT NULL;
+
+			RETURN;
+		END
+	END
+
+	SELECT TOP 1 @DateToUse = CAST(UploadDate as DATE)
+		FROM [10.21.42.36].[abhiprod].[dbo].[DocumentDetailsView]
+		WHERE CAST(UploadDate AS DATE) < @CurrentDate
+			AND CAST(uploadDate as Date) NOT IN(
+				SELECT CAST(Extract_Date as DATE)
+				FROM Document_Download_Status
+		)
+		ORDER BY UploadDate DESC;
+
+	PRINT CONVERT(NVARCHAR(10), @DateToUse,120)
+
+	IF @DateToUse IS NOT NULL
+	BEGIN
+		WITH RankedFiles AS (
+		SELECT *,
+			   ROW_NUMBER() OVER (PARTITION BY FileName,FileExtension,DocumentSizeInBytes ORDER BY documentindex) AS rn
+		FROM [10.21.42.36].[abhiprod].[dbo].[DocumentDetailsView]
+		)
+		INSERT INTO documents
+		SELECT *,'Yet to Download' as [DownloadStatus], 0 as [ProcessingCount], null as [DownloadOn], @CurrentDateT as [CreatedOn], UploadDate as [OriginalUploadDate]
+		FROM RankedFiles WHERE rn = 1 and CAST(UploadDate as DATE) = @DateToUse;
+		
+
+
+		WITH RankedFiles AS (
+			SELECT *,
+				   ROW_NUMBER() OVER (PARTITION BY FileName,FileExtension,DocumentSizeInBytes ORDER BY documentindex) AS rn
+			FROM [10.21.42.36].[abhiprod].[dbo].[DocumentDetailsView]
+		)
+		INSERT INTO DuplicateFiles
+		SELECT *,'Yet to Download' as [DownloadStatus], 0 as [ProcessingCount], null as [DownloadOn], @CurrentDateT as [CreatedOn], UploadDate as [OriginalUploadDate]
+		FROM RankedFiles WHERE rn > 1  and CAST(UploadDate as DATE) = @DateToUse;
+
+		INSERT INTO Document_Download_Status (Extract_Date, Extract_Status) VALUES 
+		(CONVERT(NVARCHAR(10), @DateToUse,120), 'Pending');
+
+		UPDATE documents SET FileExtension = LTRIM(RTRIM(FileExtension))
+		WHERE FileExtension IS NOT NULL;
+	END
+	ELSE
+	BEGIN
+		PRINT 'DATE EMPTY'
+	END
+END

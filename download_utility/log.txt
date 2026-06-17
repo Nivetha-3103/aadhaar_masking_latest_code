@@ -1,0 +1,669 @@
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661333
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661332
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661328
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661615
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661616
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661617
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661618
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661619
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661620
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661318
+8661333
+8661332
+8661328
+8661615
+8661616
+8661617
+8661618
+8661619
+8661620
+8661318
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661311
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661307
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661308
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661309
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661310
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661306
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661305
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661304
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661303
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661302
+8661311
+8661307
+8661308
+8661309
+8661310
+8661306
+8661305
+8661304
+8661303
+8661302
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661301
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661300
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661299
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661298
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661297
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661296
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661295
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661294
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661293
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661292
+8661301
+8661300
+8661299
+8661298
+8661297
+8661296
+8661295
+8661294
+8661293
+8661292
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661291
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661290
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661289
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661288
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661287
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661286
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661285
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661284
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661283
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661282
+8661291
+8661290
+8661289
+8661288
+8661287
+8661286
+8661285
+8661284
+8661283
+8661282
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661279
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661273
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661274
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661272
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661271
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661270
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661269
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661268
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661267
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661266
+8661279
+8661273
+8661274
+8661272
+8661271
+8661270
+8661269
+8661268
+8661267
+8661266
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661265
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661264
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661263
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661262
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661258
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661257
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661256
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661255
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661254
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661253
+8661265
+8661264
+8661263
+8661262
+8661258
+8661257
+8661256
+8661255
+8661254
+8661253
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661252
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661251
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661250
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661249
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661248
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661247
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661246
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661245
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661244
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661243
+8661252
+8661251
+8661250
+8661249
+8661248
+8661247
+8661246
+8661245
+8661244
+8661243
+Total Execution Time: 18.271968603134155 seconds
+2025-07-25 21:39:38,775 - INFO - main2.py:32 - Starting the process...
+2025-07-25 21:39:38,787 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:38,799 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:38,800 - INFO - main2.py:48 - Configured DOWNLOAD_LIMIT: 50, SQL_VIEW_LIMIT: 10
+2025-07-25 21:39:38,805 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:38,807 - INFO - main2.py:51 - Today's downloaded count (from DB): 107
+2025-07-25 21:39:38,807 - INFO - main2.py:54 - Daily download limit (50) already met or exceeded (107). No further downloads for today.
+2025-07-25 21:39:38,812 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:38,813 - INFO - main2.py:68 - Today's processed count: 10
+2025-07-25 21:39:38,813 - INFO - main2.py:71 - Remaining items to process to reach limit: 40
+2025-07-25 21:39:38,813 - INFO - main2.py:76 - Processing batch 1. Remaining to process: 40
+2025-07-25 21:39:38,818 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:38,819 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:38,824 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:39,026 - INFO - sql_server_handler.py:276 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-25_21-39-38.xlsx
+2025-07-25 21:39:39,027 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:39,027 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:40,125 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:41,414 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:41,426 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:41,435 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,436 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661242_250000016786_20250428.pdf
+2025-07-25 21:39:41,437 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661242_250000016786_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661242_250000016786_20250428.pdf
+2025-07-25 21:39:41,439 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661241_250000016784_20250428.pdf
+2025-07-25 21:39:41,440 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661241_250000016784_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661241_250000016784_20250428.pdf
+2025-07-25 21:39:41,441 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661240_31-25-0001179-00_20250428_PF.pdf
+2025-07-25 21:39:41,441 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661240_31-25-0001179-00_20250428_PF.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661240_31-25-0001179-00_20250428_PF.pdf
+2025-07-25 21:39:41,442 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661239_31-25-0001179-00_60PS.pdf
+2025-07-25 21:39:41,444 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661239_31-25-0001179-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661239_31-25-0001179-00_60PS.pdf
+2025-07-25 21:39:41,445 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661238_31-25-0001179-00_20250428_PC.pdf
+2025-07-25 21:39:41,446 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661238_31-25-0001179-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661238_31-25-0001179-00_20250428_PC.pdf
+2025-07-25 21:39:41,447 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661237_31-25-0001179-00_M.pdf
+2025-07-25 21:39:41,448 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661237_31-25-0001179-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661237_31-25-0001179-00_M.pdf
+2025-07-25 21:39:41,449 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661236_250000016778_20250428.pdf
+2025-07-25 21:39:41,450 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661236_250000016778_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661236_250000016778_20250428.pdf
+2025-07-25 21:39:41,451 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661235_250000016782_20250428.pdf
+2025-07-25 21:39:41,452 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661235_250000016782_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661235_250000016782_20250428.pdf
+2025-07-25 21:39:41,453 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661234_250000000868_20250428.pdf
+2025-07-25 21:39:41,454 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661234_250000000868_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661234_250000000868_20250428.pdf
+2025-07-25 21:39:41,455 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661233_250000016780_20250428.pdf
+2025-07-25 21:39:41,456 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661233_250000016780_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661233_250000016780_20250428.pdf
+2025-07-25 21:39:41,459 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:41,460 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:41,469 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,469 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:41,469 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:41,469 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_1_2025-07-25_21-39-38_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_1_2025-07-25_21-39-38_2025_07_25.csv
+2025-07-25 21:39:41,469 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:41,469 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:41,476 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,478 - INFO - main2.py:130 - After batch 1, today's processed count: 10. Remaining: 40
+2025-07-25 21:39:41,484 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,486 - INFO - main2.py:76 - Processing batch 2. Remaining to process: 40
+2025-07-25 21:39:41,494 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,495 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:41,502 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:41,519 - INFO - sql_server_handler.py:276 - Batch 2: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_2_2025-07-25_21-39-41.xlsx
+2025-07-25 21:39:41,520 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:41,520 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:42,593 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:43,908 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:43,915 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:43,921 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,922 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661232_31-25-0001178-00_20250428_PF.pdf
+2025-07-25 21:39:43,923 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661232_31-25-0001178-00_20250428_PF.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661232_31-25-0001178-00_20250428_PF.pdf
+2025-07-25 21:39:43,924 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661231_31-25-0001178-00_60PS.pdf
+2025-07-25 21:39:43,925 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661231_31-25-0001178-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661231_31-25-0001178-00_60PS.pdf
+2025-07-25 21:39:43,926 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661230_31-25-0001178-00_20250428_PC.pdf
+2025-07-25 21:39:43,928 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661230_31-25-0001178-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661230_31-25-0001178-00_20250428_PC.pdf
+2025-07-25 21:39:43,928 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661229_31-25-0001178-00_M.pdf
+2025-07-25 21:39:43,930 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661229_31-25-0001178-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661229_31-25-0001178-00_M.pdf
+2025-07-25 21:39:43,930 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661228_250000016779_20250428.pdf
+2025-07-25 21:39:43,931 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661228_250000016779_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661228_250000016779_20250428.pdf
+2025-07-25 21:39:43,932 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661227_250000016776_20250428.pdf
+2025-07-25 21:39:43,933 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661227_250000016776_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661227_250000016776_20250428.pdf
+2025-07-25 21:39:43,933 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661226_31-25-0001176-00_20250428_PF.pdf
+2025-07-25 21:39:43,934 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661226_31-25-0001176-00_20250428_PF.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661226_31-25-0001176-00_20250428_PF.pdf
+2025-07-25 21:39:43,935 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661225_31-25-0001176-00_60PS.pdf
+2025-07-25 21:39:43,936 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661225_31-25-0001176-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661225_31-25-0001176-00_60PS.pdf
+2025-07-25 21:39:43,937 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661224_31-25-0001176-00_20250428_PC.pdf
+2025-07-25 21:39:43,937 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661224_31-25-0001176-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661224_31-25-0001176-00_20250428_PC.pdf
+2025-07-25 21:39:43,938 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661223_31-25-0001176-00_M.pdf
+2025-07-25 21:39:43,939 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661223_31-25-0001176-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661223_31-25-0001176-00_M.pdf
+2025-07-25 21:39:43,941 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:43,943 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:43,950 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,951 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:43,951 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:43,951 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_2_2025-07-25_21-39-41_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_2_2025-07-25_21-39-41_2025_07_25.csv
+2025-07-25 21:39:43,951 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:43,951 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:43,957 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,959 - INFO - main2.py:130 - After batch 2, today's processed count: 10. Remaining: 40
+2025-07-25 21:39:43,965 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,967 - INFO - main2.py:76 - Processing batch 3. Remaining to process: 40
+2025-07-25 21:39:43,973 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,974 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:43,979 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:43,990 - INFO - sql_server_handler.py:276 - Batch 3: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_3_2025-07-25_21-39-43.xlsx
+2025-07-25 21:39:43,991 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:43,991 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:45,069 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:46,421 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:46,428 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:46,436 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,437 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661222_250000016775_20250428.pdf
+2025-07-25 21:39:46,438 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661222_250000016775_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661222_250000016775_20250428.pdf
+2025-07-25 21:39:46,439 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661221_250000016773_20250428.pdf
+2025-07-25 21:39:46,440 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661221_250000016773_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661221_250000016773_20250428.pdf
+2025-07-25 21:39:46,441 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661220_17-25-0000002-00_60PS.pdf
+2025-07-25 21:39:46,442 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661220_17-25-0000002-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661220_17-25-0000002-00_60PS.pdf
+2025-07-25 21:39:46,443 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661219_17-25-0000002-00_20250428_PC.pdf
+2025-07-25 21:39:46,444 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661219_17-25-0000002-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661219_17-25-0000002-00_20250428_PC.pdf
+2025-07-25 21:39:46,444 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661218_17-25-0000002-00_M.pdf
+2025-07-25 21:39:46,445 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661218_17-25-0000002-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661218_17-25-0000002-00_M.pdf
+2025-07-25 21:39:46,446 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661214_POAImage.pdf
+2025-07-25 21:39:46,447 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661214_POAImage.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661214_POAImage.pdf
+2025-07-25 21:39:46,448 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661213_image.jpeg
+2025-07-25 21:39:46,449 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661213_image.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661213_image.jpeg
+2025-07-25 21:39:46,449 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661211_digilocker_veer.pdf
+2025-07-25 21:39:46,450 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661211_digilocker_veer.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661211_digilocker_veer.pdf
+2025-07-25 21:39:46,451 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661210_1745817773617-e478c926-6bf0-44ca-9f28-5f1507212269aadhaar.pdf
+2025-07-25 21:39:46,451 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661210_1745817773617-e478c926-6bf0-44ca-9f28-5f1507212269aadhaar.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661210_1745817773617-e478c926-6bf0-44ca-9f28-5f1507212269aadhaar.pdf
+2025-07-25 21:39:46,452 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661209_image.jpeg
+2025-07-25 21:39:46,453 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661209_image.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661209_image.jpeg
+2025-07-25 21:39:46,456 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:46,458 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:46,465 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,465 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:46,465 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:46,465 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_3_2025-07-25_21-39-43_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_3_2025-07-25_21-39-43_2025_07_25.csv
+2025-07-25 21:39:46,465 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:46,465 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:46,471 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,473 - INFO - main2.py:130 - After batch 3, today's processed count: 10. Remaining: 40
+2025-07-25 21:39:46,479 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,480 - INFO - main2.py:76 - Processing batch 4. Remaining to process: 40
+2025-07-25 21:39:46,485 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,487 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:46,492 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:46,504 - INFO - sql_server_handler.py:276 - Batch 4: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_4_2025-07-25_21-39-46.xlsx
+2025-07-25 21:39:46,505 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:46,505 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:47,599 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:49,025 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:49,032 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:49,038 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,039 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661208_digilocker_veer.pdf
+2025-07-25 21:39:49,040 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661208_digilocker_veer.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661208_digilocker_veer.pdf
+2025-07-25 21:39:49,041 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661207_250000000865_20250428.pdf
+2025-07-25 21:39:49,042 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661207_250000000865_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661207_250000000865_20250428.pdf
+2025-07-25 21:39:49,042 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661206_250000000866_20250428.pdf
+2025-07-25 21:39:49,043 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661206_250000000866_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661206_250000000866_20250428.pdf
+2025-07-25 21:39:49,044 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661205_31-25-0001174-00_20250428_PF.pdf
+2025-07-25 21:39:49,044 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661205_31-25-0001174-00_20250428_PF.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661205_31-25-0001174-00_20250428_PF.pdf
+2025-07-25 21:39:49,045 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661204_31-25-0001174-00_60PS.pdf
+2025-07-25 21:39:49,046 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661204_31-25-0001174-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661204_31-25-0001174-00_60PS.pdf
+2025-07-25 21:39:49,046 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661203_31-25-0001174-00_20250428_PC.pdf
+2025-07-25 21:39:49,047 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661203_31-25-0001174-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661203_31-25-0001174-00_20250428_PC.pdf
+2025-07-25 21:39:49,047 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661202_31-25-0001174-00_M.pdf
+2025-07-25 21:39:49,048 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661202_31-25-0001174-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661202_31-25-0001174-00_M.pdf
+2025-07-25 21:39:49,049 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661201_31-25-0001160-00-01_20250428.pdf
+2025-07-25 21:39:49,049 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661201_31-25-0001160-00-01_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661201_31-25-0001160-00-01_20250428.pdf
+2025-07-25 21:39:49,050 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661200_31-25-0001160-00_60PS.pdf
+2025-07-25 21:39:49,051 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661200_31-25-0001160-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661200_31-25-0001160-00_60PS.pdf
+2025-07-25 21:39:49,051 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661199_31-25-0001160-00_20250428_PC.pdf
+2025-07-25 21:39:49,052 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661199_31-25-0001160-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661199_31-25-0001160-00_20250428_PC.pdf
+2025-07-25 21:39:49,054 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:49,056 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:49,061 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,061 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:49,061 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:49,061 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_4_2025-07-25_21-39-46_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_4_2025-07-25_21-39-46_2025_07_25.csv
+2025-07-25 21:39:49,061 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:49,061 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:49,067 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,068 - INFO - main2.py:130 - After batch 4, today's processed count: 10. Remaining: 40
+2025-07-25 21:39:49,074 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,074 - INFO - main2.py:76 - Processing batch 5. Remaining to process: 40
+2025-07-25 21:39:49,080 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,081 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:49,086 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:49,097 - INFO - sql_server_handler.py:276 - Batch 5: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_5_2025-07-25_21-39-49.xlsx
+2025-07-25 21:39:49,097 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:49,097 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:50,176 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:51,505 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:51,512 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:51,519 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,520 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661198_31-25-0001160-00_M.pdf
+2025-07-25 21:39:51,521 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661198_31-25-0001160-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661198_31-25-0001160-00_M.pdf
+2025-07-25 21:39:51,522 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661197_250000016767_20250428.pdf
+2025-07-25 21:39:51,523 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661197_250000016767_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661197_250000016767_20250428.pdf
+2025-07-25 21:39:51,523 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661196_QE0021192032504_20250428.pdf
+2025-07-25 21:39:51,524 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661196_QE0021192032504_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661196_QE0021192032504_20250428.pdf
+2025-07-25 21:39:51,525 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661195_QE0021191982504_20250428.pdf
+2025-07-25 21:39:51,526 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661195_QE0021191982504_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661195_QE0021191982504_20250428.pdf
+2025-07-25 21:39:51,526 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661194_QE0021191842504_20250428.pdf
+2025-07-25 21:39:51,527 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661194_QE0021191842504_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661194_QE0021191842504_20250428.pdf
+2025-07-25 21:39:51,528 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661193_QE0021191602504_20250428.pdf
+2025-07-25 21:39:51,529 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661193_QE0021191602504_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661193_QE0021191602504_20250428.pdf
+2025-07-25 21:39:51,530 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661191_250000000864_20250428.pdf
+2025-07-25 21:39:51,530 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661191_250000000864_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661191_250000000864_20250428.pdf
+2025-07-25 21:39:51,531 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661190_250000016762_20250428.pdf
+2025-07-25 21:39:51,532 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661190_250000016762_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661190_250000016762_20250428.pdf
+2025-07-25 21:39:51,533 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661189_QE0021191242504_20250428.pdf
+2025-07-25 21:39:51,533 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661189_QE0021191242504_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661189_QE0021191242504_20250428.pdf
+2025-07-25 21:39:51,534 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661188_IMG-20250427-WA0030.jpg
+2025-07-25 21:39:51,535 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661188_IMG-20250427-WA0030.jpg ➝ /data/Aadhaar/Input/2025-07-25/8661188_IMG-20250427-WA0030.jpg
+2025-07-25 21:39:51,538 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:51,539 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:51,544 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,545 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:51,545 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:51,545 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_5_2025-07-25_21-39-49_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_5_2025-07-25_21-39-49_2025_07_25.csv
+2025-07-25 21:39:51,545 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:51,545 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:51,550 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,551 - INFO - main2.py:130 - After batch 5, today's processed count: 10. Remaining: 40
+2025-07-25 21:39:51,555 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,557 - INFO - main2.py:76 - Processing batch 6. Remaining to process: 40
+2025-07-25 21:39:51,561 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,562 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:51,567 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:51,577 - INFO - sql_server_handler.py:276 - Batch 6: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_6_2025-07-25_21-39-51.xlsx
+2025-07-25 21:39:51,578 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:51,578 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:52,702 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:53,997 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:54,004 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:54,011 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,012 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661187_31-25-0001172-00-01_20250428.pdf
+2025-07-25 21:39:54,013 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661187_31-25-0001172-00-01_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661187_31-25-0001172-00-01_20250428.pdf
+2025-07-25 21:39:54,014 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661186_31-25-0001172-00_20250428_PF.pdf
+2025-07-25 21:39:54,015 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661186_31-25-0001172-00_20250428_PF.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661186_31-25-0001172-00_20250428_PF.pdf
+2025-07-25 21:39:54,016 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661185_31-25-0001172-00_60PS.pdf
+2025-07-25 21:39:54,017 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661185_31-25-0001172-00_60PS.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661185_31-25-0001172-00_60PS.pdf
+2025-07-25 21:39:54,018 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661184_31-25-0001172-00_20250428_PC.pdf
+2025-07-25 21:39:54,019 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661184_31-25-0001172-00_20250428_PC.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661184_31-25-0001172-00_20250428_PC.pdf
+2025-07-25 21:39:54,019 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661183_31-25-0001172-00_M.pdf
+2025-07-25 21:39:54,020 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661183_31-25-0001172-00_M.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661183_31-25-0001172-00_M.pdf
+2025-07-25 21:39:54,021 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661182_GHI-71-25-00007448-000_20250428.pdf.pdf
+2025-07-25 21:39:54,026 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661182_GHI-71-25-00007448-000_20250428.pdf.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661182_GHI-71-25-00007448-000_20250428.pdf.pdf
+2025-07-25 21:39:54,027 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661181_250000016749_20250428.pdf
+2025-07-25 21:39:54,028 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661181_250000016749_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661181_250000016749_20250428.pdf
+2025-07-25 21:39:54,029 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661180_250000016739_20250428.pdf
+2025-07-25 21:39:54,029 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661180_250000016739_20250428.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661180_250000016739_20250428.pdf
+2025-07-25 21:39:54,030 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661179_51f30efb_9681_4cb8_8d0e_86da76cdf08e.jpg
+2025-07-25 21:39:54,031 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661179_51f30efb_9681_4cb8_8d0e_86da76cdf08e.jpg ➝ /data/Aadhaar/Input/2025-07-25/8661179_51f30efb_9681_4cb8_8d0e_86da76cdf08e.jpg
+2025-07-25 21:39:54,031 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661178_POAImage.jpeg
+2025-07-25 21:39:54,032 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661178_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661178_POAImage.jpeg
+2025-07-25 21:39:54,035 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:54,036 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:54,041 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,041 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:54,041 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:54,041 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_6_2025-07-25_21-39-51_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_6_2025-07-25_21-39-51_2025_07_25.csv
+2025-07-25 21:39:54,041 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:54,041 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:54,047 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,048 - INFO - main2.py:130 - After batch 6, today's processed count: 11. Remaining: 39
+2025-07-25 21:39:54,052 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,053 - INFO - main2.py:76 - Processing batch 7. Remaining to process: 39
+2025-07-25 21:39:54,058 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,060 - INFO - main2.py:95 - Calculated batch size for export: 10
+2025-07-25 21:39:54,064 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:54,075 - INFO - sql_server_handler.py:276 - Batch 7: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_7_2025-07-25_21-39-54.xlsx
+2025-07-25 21:39:54,076 - INFO - main2.py:103 - Running batch files...
+2025-07-25 21:39:54,076 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-25 21:39:55,289 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-25 21:39:56,651 - INFO - sql_server_handler.py:323 - Read CSV successfully, shape: (10, 13)
+2025-07-25 21:39:56,661 - INFO - main2.py:111 - Successfully processed 10 records from CSV.
+2025-07-25 21:39:56,668 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:56,669 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661167_f85ede38_badc_4530_a1b7_833aa70c55c8.jpg
+2025-07-25 21:39:56,670 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661167_f85ede38_badc_4530_a1b7_833aa70c55c8.jpg ➝ /data/Aadhaar/Input/2025-07-25/8661167_f85ede38_badc_4530_a1b7_833aa70c55c8.jpg
+2025-07-25 21:39:56,671 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661166_POAImage.jpeg
+2025-07-25 21:39:56,671 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661166_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661166_POAImage.jpeg
+2025-07-25 21:39:56,672 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661165_POAImage.jpeg
+2025-07-25 21:39:56,673 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661165_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661165_POAImage.jpeg
+2025-07-25 21:39:56,673 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661164_POAImage.jpeg
+2025-07-25 21:39:56,674 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661164_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661164_POAImage.jpeg
+2025-07-25 21:39:56,674 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661163_POAImage.jpeg
+2025-07-25 21:39:56,675 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661163_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-25/8661163_POAImage.jpeg
+2025-07-25 21:39:56,676 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661161_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,676 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661161_IMG-20230830-WA0006(2).jpg ➝ /data/Aadhaar/Input/2025-07-25/8661161_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,677 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661157_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,678 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661157_IMG-20230830-WA0006(2).jpg ➝ /data/Aadhaar/Input/2025-07-25/8661157_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,679 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661158_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,679 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661158_IMG-20230830-WA0006(2).jpg ➝ /data/Aadhaar/Input/2025-07-25/8661158_IMG-20230830-WA0006(2).jpg
+2025-07-25 21:39:56,680 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661160_Screenshot_2025-04-27-17-40-17-66_dd2f310af1adad38871062fb47356bb5.jpg
+2025-07-25 21:39:56,681 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661160_Screenshot_2025-04-27-17-40-17-66_dd2f310af1adad38871062fb47356bb5.jpg ➝ /data/Aadhaar/Input/2025-07-25/8661160_Screenshot_2025-04-27-17-40-17-66_dd2f310af1adad38871062fb47356bb5.jpg
+2025-07-25 21:39:56,682 - INFO - sql_server_handler.py:357 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661156_250000016734_20250427.pdf
+2025-07-25 21:39:56,682 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661156_250000016734_20250427.pdf ➝ /data/Aadhaar/Input/2025-07-25/8661156_250000016734_20250427.pdf
+2025-07-25 21:39:56,685 - INFO - sql_server_handler.py:410 - Inserted 10 file records into files table.
+2025-07-25 21:39:56,686 - INFO - sql_server_handler.py:389 - Download statuses updated and files recorded successfully.
+2025-07-25 21:39:56,692 - INFO - sql_server_handler.py:33 - Connected to SQL Server successfully.
+2025-07-25 21:39:56,692 - ERROR - sql_server_handler.py:446 - MSSQL update error: ('42000', '[42000] [Microsoft][ODBC Driver 18 for SQL Server]Syntax error, permission violation, or other nonspecific error (0) (SQLExecDirectW)')
+2025-07-25 21:39:56,692 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-25 21:39:56,692 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_7_2025-07-25_21-39-54_2025_07_25.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_7_2025-07-25_21-39-54_2025_07_25.csv
+2025-07-25 21:39:56,692 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-25 21:39:56,692 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-25 21:39:56,692 - INFO - main2.py:144 - Process finished.
+2025-07-25 21:39:56,692 - INFO - main2.py:146 - Total Execution Time: 17.916913747787476 seconds
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661242
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661241
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661240
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661239
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661238
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661237
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661236
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661235
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661234
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661233
+8661242
+8661241
+8661240
+8661239
+8661238
+8661237
+8661236
+8661235
+8661234
+8661233
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661232
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661231
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661230
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661229
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661228
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661227
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661226
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661225
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661224
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661223
+8661232
+8661231
+8661230
+8661229
+8661228
+8661227
+8661226
+8661225
+8661224
+8661223
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661222
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661221
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661220
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661219
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661218
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661214
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661213
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661211
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661210
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661209
+8661222
+8661221
+8661220
+8661219
+8661218
+8661214
+8661213
+8661211
+8661210
+8661209
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661208
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661207
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661206
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661205
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661204
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661203
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661202
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661201
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661200
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661199
+8661208
+8661207
+8661206
+8661205
+8661204
+8661203
+8661202
+8661201
+8661200
+8661199
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661198
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661197
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661196
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661195
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661194
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661193
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661191
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661190
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661189
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661188
+8661198
+8661197
+8661196
+8661195
+8661194
+8661193
+8661191
+8661190
+8661189
+8661188
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661187
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661186
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661185
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661184
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661183
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661182
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661181
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661180
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661179
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661178
+8661187
+8661186
+8661185
+8661184
+8661183
+8661182
+8661181
+8661180
+8661179
+8661178
+UPLOAD_DATE_ORDER: DESC
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+True
+/data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script
+   0   1   2   3   4   5   6   7   8   9   10  11       12
+0 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661167
+1 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661166
+2 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661165
+3 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661164
+4 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661163
+5 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661161
+6 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661157
+7 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661158
+8 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661160
+9 NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN NaN  8661156
+8661167
+8661166
+8661165
+8661164
+8661163
+8661161
+8661157
+8661158
+8661160
+8661156
+Total Execution Time: 17.916913747787476 seconds

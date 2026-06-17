@@ -1,0 +1,160 @@
+2025-07-25 20:28:53,270 - ERROR - Failed to get process details: (pyodbc.Error) ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-07-25 20:28:53,271 - ERROR - Health check failed: (pyodbc.Error) ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+Traceback (most recent call last):
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 713, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 675, in __init__
+    self.__connect()
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 901, in __connect
+    with util.safe_reraise():
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 897, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 625, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pyodbc.Error: ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/workflow_v2/storage_checkup/storage_main.py", line 193, in perform_health_check
+    initialize_all_processes(session)
+  File "/data/workflow_v2/storage_checkup/storage_main.py", line 122, in initialize_all_processes
+    count = session.query(ProcessHealthCheck).count()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/query.py", line 3147, in count
+    self._legacy_from_self(col).enable_eagerloads(False).scalar()
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/query.py", line 2836, in scalar
+    ret = self.one()
+          ^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/query.py", line 2809, in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/query.py", line 2858, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2365, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2241, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 2110, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 1189, in _connection_for_bind
+    conn = bind.connect()
+           ^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3274, in connect
+    return self._connection_cls(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 148, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 2439, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 713, in checkout
+    rec = pool._do_get()
+          ^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 179, in _do_get
+    with util.safe_reraise():
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/impl.py", line 177, in _do_get
+    return self._create_connection()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 675, in __init__
+    self.__connect()
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 901, in __connect
+    with util.safe_reraise():
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/pool/base.py", line 897, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/engine/default.py", line 625, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.DBAPIError: (pyodbc.Error) ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-07-25 20:28:53,275 - ERROR - Failed to get process details: (pyodbc.Error) ('01000', "[01000] [unixODBC][Driver Manager]Can't open lib 'ODBC Driver 17 for SQL Server' : file not found (0) (SQLDriverConnect)")
+(Background on this error at: https://sqlalche.me/e/20/dbapi)
+2025-07-25 20:29:29,971 - INFO - Initialized: Download (Limit=1000, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,972 - INFO - Initialized: Extraction (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,972 - INFO - Initialized: Workers (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Identification (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Middleware (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Output Creation (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Upload (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Health Checkup (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: CPU Utilization (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:29,973 - INFO - Initialized: Memory Utilization (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-25 20:29:31,012 - INFO - Updated CPU Utilization: 0.1% | Critical: False
+2025-07-25 20:29:31,018 - INFO - Updated Memory Utilization: 35.7% | Critical: False
+2025-07-25 20:30:21,618 - INFO - Initialization skipped: table already has data.
+2025-07-25 20:30:22,623 - INFO - Updated CPU Utilization: 0.2% | Critical: False
+2025-07-25 20:30:22,629 - INFO - Updated Memory Utilization: 35.7% | Critical: False
+2025-07-25 20:34:33,287 - INFO - Initialized: Download (Limit=50, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Extraction (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Workers (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Identification (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Middleware (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Output Creation (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Upload (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Health Checkup (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: CPU Utilization (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:33,288 - INFO - Initialized: Memory Utilization (Limit=10, Server=ABHINXAADUAPPDB)
+2025-07-25 20:34:34,298 - INFO - Updated CPU Utilization: 0.1% | Critical: False
+2025-07-25 20:34:34,301 - INFO - Updated Memory Utilization: 35.7% | Critical: False

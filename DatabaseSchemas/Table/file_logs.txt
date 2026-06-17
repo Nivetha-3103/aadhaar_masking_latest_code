@@ -1,0 +1,39 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[file_logs]    Script Date: 10/28/2025 11:10:07 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[file_logs](
+	[log_id] [int] IDENTITY(11,1) NOT NULL,
+	[log_description] [nvarchar](max) NOT NULL,
+	[log_type] [nvarchar](100) NOT NULL,
+	[log_datetime] [datetime2](0) NOT NULL,
+	[file_id] [int] NOT NULL,
+	[log_error_code] [nvarchar](50) NULL,
+	[log_error_description] [nvarchar](max) NULL,
+	[additional_information] [nvarchar](max) NULL,
+	[worker_no] [nvarchar](50) NULL,
+	[failure_stage] [varchar](100) NULL,
+	[extraction_id] [int] NULL,
+ CONSTRAINT [PK_file_logs_log_id] PRIMARY KEY CLUSTERED 
+(
+	[log_id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+
+ALTER TABLE [dbo].[file_logs] ADD  DEFAULT (getdate()) FOR [log_datetime]
+GO
+
+ALTER TABLE [dbo].[file_logs] ADD  DEFAULT (NULL) FOR [log_error_code]
+GO
+
+ALTER TABLE [dbo].[file_logs] ADD  DEFAULT (NULL) FOR [worker_no]
+GO
+

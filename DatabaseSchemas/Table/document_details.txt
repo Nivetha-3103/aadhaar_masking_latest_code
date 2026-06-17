@@ -1,0 +1,178 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[document_details]    Script Date: 10/28/2025 11:06:30 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[document_details](
+	[document_index] [bigint] NOT NULL,
+	[upload_date] [datetime2](0) NULL,
+	[file_name] [nvarchar](255) NULL,
+	[file_extension] [nvarchar](50) NULL,
+	[document_size_in_bytes] [int] NULL,
+	[no_of_pages] [int] NULL,
+	[ItemIndex] [bigint] NULL,
+	[policy_number] [nvarchar](100) NULL,
+	[template_id] [nvarchar](100) NULL,
+	[source_system] [nvarchar](100) NULL,
+	[document_type] [nvarchar](100) NULL,
+	[delivery_channel] [nvarchar](100) NULL,
+	[description] [nvarchar](255) NULL,
+	[claim_number] [nvarchar](100) NULL,
+	[proposal_number] [nvarchar](100) NULL,
+	[claim_type] [nvarchar](100) NULL,
+	[member_id] [nvarchar](100) NULL,
+	[member_name] [nvarchar](255) NULL,
+	[customer_id] [nvarchar](100) NULL,
+	[agent_id] [nvarchar](100) NULL,
+	[provider_id] [nvarchar](100) NULL,
+	[case_number] [nvarchar](100) NULL,
+	[mobile_number] [nvarchar](20) NULL,
+	[month] [nvarchar](20) NULL,
+	[year] [int] NULL,
+	[application_number] [nvarchar](100) NULL,
+	[global_id] [nvarchar](100) NULL,
+	[arf_number] [nvarchar](100) NULL,
+	[endorsement_no] [nvarchar](100) NULL,
+	[lead_id] [nvarchar](100) NULL,
+	[certificate_number] [nvarchar](100) NULL,
+	[commission_cycle] [nvarchar](100) NULL,
+	[medical_test_number] [nvarchar](100) NULL,
+	[old_proposal_number] [nvarchar](100) NULL,
+	[activity_id] [nvarchar](100) NULL,
+	[mb_reference_num] [nvarchar](100) NULL,
+	[master_policy_number] [nvarchar](100) NULL,
+	[employee_id] [nvarchar](100) NULL,
+	[document_uuid] [nvarchar](100) NULL,
+	[inward_number] [nvarchar](100) NULL,
+	[download_status] [nvarchar](100) NULL,
+	[ParentFolderIndex] [nvarchar](100) NULL,
+ CONSTRAINT [PK_document_details_document_index] PRIMARY KEY CLUSTERED 
+(
+	[document_index] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [upload_date]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [file_name]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [file_extension]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [document_size_in_bytes]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [no_of_pages]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [policy_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [template_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [source_system]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [document_type]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [delivery_channel]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [description]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [claim_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [proposal_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [claim_type]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [member_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [member_name]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [customer_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [agent_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [provider_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [case_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [mobile_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [month]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [year]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [application_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [global_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [arf_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [endorsement_no]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [lead_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [certificate_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [commission_cycle]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [medical_test_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [old_proposal_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [activity_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [mb_reference_num]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [master_policy_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [employee_id]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [document_uuid]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [inward_number]
+GO
+
+ALTER TABLE [dbo].[document_details] ADD  DEFAULT (NULL) FOR [download_status]
+GO
+

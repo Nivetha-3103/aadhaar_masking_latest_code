@@ -1,0 +1,124 @@
+2025-07-23 19:18:19,612 - INFO - Fetched 34 records for 3 workers.
+2025-07-23 19:18:19,613 - ERROR - [Attempt 1] Error during main process: name 'session' is not defined
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 116, in <module>
+    session = Session()
+              ^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 5143, in __call__
+    return self.class_(**local_kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Session.__init__() got an unexpected keyword argument 'bine'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 127, in <module>
+    session.rollback()
+    ^^^^^^^
+NameError: name 'session' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 132, in <module>
+    session.close()
+    ^^^^^^^
+NameError: name 'session' is not defined
+2025-07-23 19:18:19,618 - INFO - Retrying in 60 seconds...
+2025-07-23 19:19:32,658 - INFO - Fetched 34 records for 3 workers.
+2025-07-23 19:19:32,658 - ERROR - [Attempt 1] Error during main process: name 'session' is not defined
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 116, in <module>
+    session = Session()
+              ^^^^^^^^^
+  File "/data/utility/mutility/lib64/python3.11/site-packages/sqlalchemy/orm/session.py", line 5143, in __call__
+    return self.class_(**local_kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Session.__init__() got an unexpected keyword argument 'bine'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 127, in <module>
+    session.rollback()
+    ^^^^^^^
+NameError: name 'session' is not defined
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/workflow_v2/worker/worker_main.py", line 132, in <module>
+    session.close()
+    ^^^^^^^
+NameError: name 'session' is not defined
+2025-07-23 19:19:32,660 - INFO - Retrying in 60 seconds...
+2025-07-23 19:21:07,742 - INFO - Fetched 34 records for 3 workers.
+2025-07-23 19:21:07,764 - INFO - Assigned record ID 34 to Worker 1
+2025-07-23 19:21:07,769 - INFO - Assigned record ID 33 to Worker 2
+2025-07-23 19:21:07,773 - INFO - Assigned record ID 32 to Worker 3
+2025-07-23 19:21:07,777 - INFO - Assigned record ID 31 to Worker 1
+2025-07-23 19:21:07,781 - INFO - Assigned record ID 30 to Worker 2
+2025-07-23 19:21:07,785 - INFO - Assigned record ID 29 to Worker 3
+2025-07-23 19:21:07,789 - INFO - Assigned record ID 28 to Worker 1
+2025-07-23 19:21:07,792 - INFO - Assigned record ID 27 to Worker 2
+2025-07-23 19:21:07,795 - INFO - Assigned record ID 26 to Worker 3
+2025-07-23 19:21:07,799 - INFO - Assigned record ID 25 to Worker 1
+2025-07-23 19:21:07,803 - INFO - Assigned record ID 24 to Worker 2
+2025-07-23 19:21:07,806 - INFO - Assigned record ID 23 to Worker 3
+2025-07-23 19:21:07,810 - INFO - Assigned record ID 22 to Worker 1
+2025-07-23 19:21:07,822 - INFO - Assigned record ID 21 to Worker 2
+2025-07-23 19:21:07,827 - INFO - Assigned record ID 20 to Worker 3
+2025-07-23 19:21:07,831 - INFO - Assigned record ID 19 to Worker 1
+2025-07-23 19:21:07,834 - INFO - Assigned record ID 18 to Worker 2
+2025-07-23 19:21:07,837 - INFO - Assigned record ID 17 to Worker 3
+2025-07-23 19:21:07,841 - INFO - Assigned record ID 16 to Worker 1
+2025-07-23 19:21:07,844 - INFO - Assigned record ID 15 to Worker 2
+2025-07-23 19:21:07,848 - INFO - Assigned record ID 14 to Worker 3
+2025-07-23 19:21:07,852 - INFO - Assigned record ID 13 to Worker 1
+2025-07-23 19:21:07,855 - INFO - Assigned record ID 12 to Worker 2
+2025-07-23 19:21:07,859 - INFO - Assigned record ID 11 to Worker 3
+2025-07-23 19:21:07,863 - INFO - Assigned record ID 10 to Worker 1
+2025-07-23 19:21:07,866 - INFO - Assigned record ID 9 to Worker 2
+2025-07-23 19:21:07,870 - INFO - Assigned record ID 8 to Worker 3
+2025-07-23 19:21:07,873 - INFO - Assigned record ID 7 to Worker 1
+2025-07-23 19:21:07,877 - INFO - Assigned record ID 6 to Worker 2
+2025-07-23 19:21:07,880 - INFO - Assigned record ID 5 to Worker 3
+2025-07-23 19:21:07,884 - INFO - Assigned record ID 4 to Worker 1
+2025-07-23 19:21:07,888 - INFO - Assigned record ID 3 to Worker 2
+2025-07-23 19:21:07,892 - INFO - Assigned record ID 2 to Worker 3
+2025-07-23 19:21:07,895 - INFO - Assigned record ID 1 to Worker 1
+2025-07-23 19:22:35,485 - INFO - Fetched 34 records for 1 workers.
+2025-07-23 19:22:35,497 - INFO - Assigned record ID 34 to Worker 1
+2025-07-23 19:22:35,508 - INFO - Assigned record ID 33 to Worker 1
+2025-07-23 19:22:35,512 - INFO - Assigned record ID 32 to Worker 1
+2025-07-23 19:22:35,515 - INFO - Assigned record ID 31 to Worker 1
+2025-07-23 19:22:35,519 - INFO - Assigned record ID 30 to Worker 1
+2025-07-23 19:22:35,522 - INFO - Assigned record ID 29 to Worker 1
+2025-07-23 19:22:35,524 - INFO - Assigned record ID 28 to Worker 1
+2025-07-23 19:22:35,528 - INFO - Assigned record ID 27 to Worker 1
+2025-07-23 19:22:35,531 - INFO - Assigned record ID 26 to Worker 1
+2025-07-23 19:22:35,533 - INFO - Assigned record ID 25 to Worker 1
+2025-07-23 19:22:35,536 - INFO - Assigned record ID 24 to Worker 1
+2025-07-23 19:22:35,539 - INFO - Assigned record ID 23 to Worker 1
+2025-07-23 19:22:35,541 - INFO - Assigned record ID 22 to Worker 1
+2025-07-23 19:22:35,546 - INFO - Assigned record ID 21 to Worker 1
+2025-07-23 19:22:35,553 - INFO - Assigned record ID 20 to Worker 1
+2025-07-23 19:22:35,555 - INFO - Assigned record ID 19 to Worker 1
+2025-07-23 19:22:35,558 - INFO - Assigned record ID 18 to Worker 1
+2025-07-23 19:22:35,562 - INFO - Assigned record ID 17 to Worker 1
+2025-07-23 19:22:35,564 - INFO - Assigned record ID 16 to Worker 1
+2025-07-23 19:22:35,567 - INFO - Assigned record ID 15 to Worker 1
+2025-07-23 19:22:35,570 - INFO - Assigned record ID 14 to Worker 1
+2025-07-23 19:22:35,571 - INFO - Assigned record ID 13 to Worker 1
+2025-07-23 19:22:35,574 - INFO - Assigned record ID 12 to Worker 1
+2025-07-23 19:22:35,577 - INFO - Assigned record ID 11 to Worker 1
+2025-07-23 19:22:35,579 - INFO - Assigned record ID 10 to Worker 1
+2025-07-23 19:22:35,582 - INFO - Assigned record ID 9 to Worker 1
+2025-07-23 19:22:35,585 - INFO - Assigned record ID 8 to Worker 1
+2025-07-23 19:22:35,586 - INFO - Assigned record ID 7 to Worker 1
+2025-07-23 19:22:35,589 - INFO - Assigned record ID 6 to Worker 1
+2025-07-23 19:22:35,592 - INFO - Assigned record ID 5 to Worker 1
+2025-07-23 19:22:35,594 - INFO - Assigned record ID 4 to Worker 1
+2025-07-23 19:22:35,597 - INFO - Assigned record ID 3 to Worker 1
+2025-07-23 19:22:35,600 - INFO - Assigned record ID 2 to Worker 1
+2025-07-23 19:22:35,602 - INFO - Assigned record ID 1 to Worker 1

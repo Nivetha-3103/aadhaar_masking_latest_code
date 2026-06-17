@@ -1,0 +1,8 @@
+#* * * * * /data/workflow_v2/shell_scripts/stroage_schedule.sh >> /data/workflow_v2/runner_log/str_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/du_schedule.sh >> /data/workflow_v2/runner_log/du_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/ext_schedule.sh >> /data/workflow_v2/runner_log/ext_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/workers_schedule.sh >> /data/workflow_v2/runner_log/wrk_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/id_schedule.sh >> /data/workflow_v2/runner_log/id_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/mw_Schedule.sh >> /data/workflow_v2/runner_log/mw_runner.log 2>&1
+#* * * * * /data/workflow_v2/shell_scripts/out_schedule.sh >> /data/workflow_v2/runner_log/out_runner.log 2>&1
+

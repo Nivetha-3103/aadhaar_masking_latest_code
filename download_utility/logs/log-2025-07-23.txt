@@ -1,0 +1,296 @@
+2025-07-23 17:51:19,736 - INFO - main.py:31 - Starting the process...
+2025-07-23 17:51:19,750 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:51:19,782 - INFO - main.py:34 - Today's downloaded count: 0
+2025-07-23 17:51:19,782 - INFO - main.py:42 - Calling stored procedure as downloaded count is 0
+2025-07-23 17:51:19,788 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:51:19,788 - INFO - sql_server_handler.py:47 - Executing stored procedure: usp_GetColumnCount
+2025-07-23 17:51:19,815 - ERROR - sql_server_handler.py:59 - Error executing stored procedure: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Could not find stored procedure 'usp_GetColumnCount'. (2812) (SQLExecDirectW)")
+2025-07-23 17:51:19,821 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:51:19,822 - INFO - main.py:46 - No records in View table
+2025-07-23 17:54:09,292 - INFO - main.py:31 - Starting the process...
+2025-07-23 17:54:09,305 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:09,306 - INFO - main.py:34 - Today's downloaded count: 0
+2025-07-23 17:54:09,306 - INFO - main.py:42 - Calling stored procedure as downloaded count is 0
+2025-07-23 17:54:09,313 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:09,313 - INFO - sql_server_handler.py:47 - Executing stored procedure: DOWNLOAD_VIEW_DATEWISE
+2025-07-23 17:54:09,587 - INFO - sql_server_handler.py:56 - Stored procedure executed successfully.
+2025-07-23 17:54:09,594 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:09,601 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:09,603 - INFO - main.py:54 - Processing batch 1
+2025-07-23 17:54:09,609 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:09,610 - INFO - main.py:61 - Calculated batch size: 10
+2025-07-23 17:54:09,615 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:54:10,079 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to C:\OmniDocs\Utilities\BulkDownload\XLSX/export_batch_1_2025-07-23_17-54-09.xlsx
+2025-07-23 17:54:10,080 - WARNING - bat_handler.py:16 - Batch file path is invalid or does not exist.
+2025-07-23 17:58:42,207 - INFO - main.py:31 - Starting the process...
+2025-07-23 17:58:42,222 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:58:42,223 - INFO - main.py:34 - Today's downloaded count: 10
+2025-07-23 17:58:42,229 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:58:42,230 - INFO - main.py:54 - Processing batch 1
+2025-07-23 17:58:42,239 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:58:42,242 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 17:58:42,250 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 17:58:42,511 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_17-58-42.xlsx
+2025-07-23 17:58:42,512 - WARNING - bat_handler.py:16 - Batch file path is invalid or does not exist.
+2025-07-23 18:01:55,820 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:01:55,834 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:01:55,835 - INFO - main.py:34 - Today's downloaded count: 10
+2025-07-23 18:01:55,842 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:01:55,843 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:01:55,848 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:01:55,849 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:01:55,854 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:01:56,099 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-01-56.xlsx
+2025-07-23 18:01:56,100 - WARNING - bat_handler.py:16 - Batch file path is invalid or does not exist.
+2025-07-23 18:05:39,525 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:05:39,539 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:05:39,540 - INFO - main.py:34 - Today's downloaded count: 10
+2025-07-23 18:05:39,546 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:05:39,547 - INFO - main.py:94 - Process completed successfully.
+2025-07-23 18:30:39,392 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:30:39,406 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:39,407 - INFO - main.py:34 - Today's downloaded count: 0
+2025-07-23 18:30:39,407 - INFO - main.py:42 - Calling stored procedure as downloaded count is 0
+2025-07-23 18:30:39,413 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:39,413 - INFO - sql_server_handler.py:47 - Executing stored procedure: DOWNLOAD_VIEW_DATEWISE
+2025-07-23 18:30:41,181 - INFO - sql_server_handler.py:56 - Stored procedure executed successfully.
+2025-07-23 18:30:41,191 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:41,201 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:41,203 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:30:41,212 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:41,214 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:30:41,223 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:30:41,545 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-30-41.xlsx
+2025-07-23 18:30:41,546 - WARNING - bat_handler.py:23 - Batch file path is invalid or does not exist.
+2025-07-23 18:32:52,993 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:32:53,008 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:32:53,009 - INFO - main.py:34 - Today's downloaded count: 254
+2025-07-23 18:32:53,016 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:32:53,017 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:32:53,024 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:32:53,026 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:32:53,032 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:32:53,283 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-32-53.xlsx
+2025-07-23 18:32:53,284 - WARNING - bat_handler.py:24 - Batch file path is invalid or does not exist.
+2025-07-23 18:35:03,627 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:35:03,641 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:35:03,642 - INFO - main.py:34 - Today's downloaded count: 254
+2025-07-23 18:35:03,649 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:35:03,650 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:35:03,658 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:35:03,659 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:35:03,666 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:35:03,922 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-35-03.xlsx
+2025-07-23 18:35:03,923 - WARNING - bat_handler.py:25 - Batch file path is invalid or does not exist.
+2025-07-23 18:45:12,081 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:45:12,097 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:12,098 - INFO - main.py:34 - Today's downloaded count: 0
+2025-07-23 18:45:12,098 - INFO - main.py:42 - Calling stored procedure as downloaded count is 0
+2025-07-23 18:45:12,106 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:12,106 - INFO - sql_server_handler.py:47 - Executing stored procedure: DOWNLOAD_VIEW_DATEWISE
+2025-07-23 18:45:12,853 - INFO - sql_server_handler.py:56 - Stored procedure executed successfully.
+2025-07-23 18:45:12,860 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:12,868 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:12,870 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:45:12,876 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:12,878 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:45:12,885 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:13,250 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-45-13.xlsx
+2025-07-23 18:45:13,251 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:45:14,624 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:45:16,947 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:45:16,965 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:16,967 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662061_Selfie.jpeg
+2025-07-23 18:45:16,973 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662062_POAImage.pdf
+2025-07-23 18:45:16,974 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662060_POAImage.jpeg
+2025-07-23 18:45:16,976 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662058_POAImage.pdf
+2025-07-23 18:45:16,977 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662057_POAImage.jpeg
+2025-07-23 18:45:16,978 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:45:16,979 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:45:16,980 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_1_2025-07-23_18-45-13_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_1_2025-07-23_18-45-13_2025_07_23.csv
+2025-07-23 18:45:16,980 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:45:16,980 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:45:16,988 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:16,995 - INFO - main.py:54 - Processing batch 2
+2025-07-23 18:45:17,001 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:17,003 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:45:17,011 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:17,024 - INFO - sql_server_handler.py:204 - Batch 2: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_2_2025-07-23_18-45-17.xlsx
+2025-07-23 18:45:17,026 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:45:18,294 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:45:20,716 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:45:20,738 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:20,740 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662056_POAImage.jpeg
+2025-07-23 18:45:20,742 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662054_POAImage.pdf
+2025-07-23 18:45:20,744 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662053_POAImage.jpeg
+2025-07-23 18:45:20,746 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662052_POAImage.jpeg
+2025-07-23 18:45:20,748 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662051_UPP310325164869671__1.pdf
+2025-07-23 18:45:20,750 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:45:20,751 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:45:20,751 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_2_2025-07-23_18-45-17_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_2_2025-07-23_18-45-17_2025_07_23.csv
+2025-07-23 18:45:20,751 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:45:20,752 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:45:20,761 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:20,763 - INFO - main.py:54 - Processing batch 3
+2025-07-23 18:45:20,771 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:20,773 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:45:20,780 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:20,800 - INFO - sql_server_handler.py:204 - Batch 3: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_3_2025-07-23_18-45-20.xlsx
+2025-07-23 18:45:20,801 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:45:22,086 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:45:24,514 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:45:24,534 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:24,536 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662049_POAImage.jpeg
+2025-07-23 18:45:24,538 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662048_POAImage.jpeg
+2025-07-23 18:45:24,539 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662047_Screenshot_2025_04_27_20_24_40_454_com_apepdcl_easternpower.jpg
+2025-07-23 18:45:24,541 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662046_POAImage.pdf
+2025-07-23 18:45:24,542 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662045_POAImage.jpeg
+2025-07-23 18:45:24,544 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:45:24,545 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:45:24,546 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_3_2025-07-23_18-45-20_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_3_2025-07-23_18-45-20_2025_07_23.csv
+2025-07-23 18:45:24,546 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:45:24,546 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:45:24,555 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:24,557 - INFO - main.py:54 - Processing batch 4
+2025-07-23 18:45:24,565 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:24,567 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:45:24,575 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:24,594 - INFO - sql_server_handler.py:204 - Batch 4: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_4_2025-07-23_18-45-24.xlsx
+2025-07-23 18:45:24,595 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:45:25,876 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:45:28,329 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:45:28,346 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:28,348 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662044_Screenshot_2025_04_27_20_24_40_454_com_apepdcl_easternpower.jpg
+2025-07-23 18:45:28,349 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662043_POAImage.jpeg
+2025-07-23 18:45:28,351 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662042_UPP150425082327356_final.pdf
+2025-07-23 18:45:28,352 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662039_POAImage.jpeg
+2025-07-23 18:45:28,354 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8662038_POAImage.jpeg
+2025-07-23 18:45:28,356 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:45:28,356 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:45:28,357 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_4_2025-07-23_18-45-24_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_4_2025-07-23_18-45-24_2025_07_23.csv
+2025-07-23 18:45:28,357 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:45:28,357 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:45:28,365 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:28,367 - INFO - main.py:54 - Processing batch 5
+2025-07-23 18:45:28,374 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:28,376 - INFO - main.py:61 - Calculated batch size: 0
+2025-07-23 18:45:28,384 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:45:28,387 - INFO - sql_server_handler.py:181 - No records found in batch 5.
+2025-07-23 18:51:58,644 - INFO - main.py:31 - Starting the process...
+2025-07-23 18:51:58,660 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:58,661 - INFO - main.py:34 - Today's downloaded count: 0
+2025-07-23 18:51:58,661 - INFO - main.py:42 - Calling stored procedure as downloaded count is 0
+2025-07-23 18:51:58,667 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:58,668 - INFO - sql_server_handler.py:47 - Executing stored procedure: DOWNLOAD_VIEW_DATEWISE
+2025-07-23 18:51:59,504 - INFO - sql_server_handler.py:56 - Stored procedure executed successfully.
+2025-07-23 18:51:59,511 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:59,519 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:59,521 - INFO - main.py:54 - Processing batch 1
+2025-07-23 18:51:59,528 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:59,530 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:51:59,537 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:51:59,821 - INFO - sql_server_handler.py:204 - Batch 1: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_1_2025-07-23_18-51-59.xlsx
+2025-07-23 18:51:59,822 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:52:01,137 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:52:03,517 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:52:03,534 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:03,535 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661762_PAN.jpeg
+2025-07-23 18:52:03,536 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661762_PAN.jpeg ➝ /data/Aadhaar/Input/2025-07-23/8661762_PAN.jpeg
+2025-07-23 18:52:03,537 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661760_POAImage.jpeg
+2025-07-23 18:52:03,538 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661760_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-23/8661760_POAImage.jpeg
+2025-07-23 18:52:03,539 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661758_8659376_IMG-20250424-WA0070.jpg
+2025-07-23 18:52:03,540 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661758_8659376_IMG-20250424-WA0070.jpg ➝ /data/Aadhaar/Input/2025-07-23/8661758_8659376_IMG-20250424-WA0070.jpg
+2025-07-23 18:52:03,541 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661759_8659375_IMG-20250424-WA0069.jpg
+2025-07-23 18:52:03,541 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661759_8659375_IMG-20250424-WA0069.jpg ➝ /data/Aadhaar/Input/2025-07-23/8661759_8659375_IMG-20250424-WA0069.jpg
+2025-07-23 18:52:03,542 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661756_8659381_Deetya Kohli summary 2018.zip
+2025-07-23 18:52:03,542 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661756_8659381_Deetya Kohli summary 2018.zip ➝ /data/Aadhaar/Input/2025-07-23/8661756_8659381_Deetya Kohli summary 2018.zip
+2025-07-23 18:52:03,550 - INFO - sql_server_handler.py:335 - Inserted 5 file records into files table.
+2025-07-23 18:52:03,552 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:52:03,552 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:52:03,553 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_1_2025-07-23_18-51-59_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_1_2025-07-23_18-51-59_2025_07_23.csv
+2025-07-23 18:52:03,553 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:52:03,553 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:52:03,561 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:03,562 - INFO - main.py:54 - Processing batch 2
+2025-07-23 18:52:03,570 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:03,572 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:52:03,579 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:03,592 - INFO - sql_server_handler.py:204 - Batch 2: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_2_2025-07-23_18-52-03.xlsx
+2025-07-23 18:52:03,593 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:52:04,885 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:52:07,345 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:52:07,365 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:07,367 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661757_8659379_Aadhaar Card Different Angles.pdf
+2025-07-23 18:52:07,368 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661757_8659379_Aadhaar Card Different Angles.pdf ➝ /data/Aadhaar/Input/2025-07-23/8661757_8659379_Aadhaar Card Different Angles.pdf
+2025-07-23 18:52:07,371 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661754_8659389_small inverted JPG.jpg
+2025-07-23 18:52:07,373 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661754_8659389_small inverted JPG.jpg ➝ /data/Aadhaar/Input/2025-07-23/8661754_8659389_small inverted JPG.jpg
+2025-07-23 18:52:07,374 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661755_8659388_vertical inverted PDF.pdf
+2025-07-23 18:52:07,375 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661755_8659388_vertical inverted PDF.pdf ➝ /data/Aadhaar/Input/2025-07-23/8661755_8659388_vertical inverted PDF.pdf
+2025-07-23 18:52:07,377 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661752_8659396_IMG-20250424-WA0071.jpg
+2025-07-23 18:52:07,378 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661752_8659396_IMG-20250424-WA0071.jpg ➝ /data/Aadhaar/Input/2025-07-23/8661752_8659396_IMG-20250424-WA0071.jpg
+2025-07-23 18:52:07,379 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661753_8659391_full flipped.pdf
+2025-07-23 18:52:07,380 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661753_8659391_full flipped.pdf ➝ /data/Aadhaar/Input/2025-07-23/8661753_8659391_full flipped.pdf
+2025-07-23 18:52:07,389 - INFO - sql_server_handler.py:335 - Inserted 5 file records into files table.
+2025-07-23 18:52:07,391 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:52:07,391 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:52:07,392 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_2_2025-07-23_18-52-03_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_2_2025-07-23_18-52-03_2025_07_23.csv
+2025-07-23 18:52:07,392 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:52:07,393 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:52:07,401 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:07,403 - INFO - main.py:54 - Processing batch 3
+2025-07-23 18:52:07,410 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:07,412 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:52:07,419 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:07,437 - INFO - sql_server_handler.py:204 - Batch 3: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_3_2025-07-23_18-52-07.xlsx
+2025-07-23 18:52:07,438 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:52:08,698 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:52:10,916 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:52:10,933 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:10,935 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661750_8660814_8660648_metrohospitalthanegmail.zip
+2025-07-23 18:52:10,936 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661750_8660814_8660648_metrohospitalthanegmail.zip ➝ /data/Aadhaar/Input/2025-07-23/8661750_8660814_8660648_metrohospitalthanegmail.zip
+2025-07-23 18:52:10,937 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661745_8660828_8660463_Samson Aadhaar in email body.zip
+2025-07-23 18:52:10,938 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661745_8660828_8660463_Samson Aadhaar in email body.zip ➝ /data/Aadhaar/Input/2025-07-23/8661745_8660828_8660463_Samson Aadhaar in email body.zip
+2025-07-23 18:52:10,939 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661746_8660827_8660465_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:10,940 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661746_8660827_8660465_Samson Aadhaar in PDF attachment.zip ➝ /data/Aadhaar/Input/2025-07-23/8661746_8660827_8660465_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:10,941 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661739_8661610_8661379_Samson Aadhaar in email body.zip
+2025-07-23 18:52:10,942 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661739_8661610_8661379_Samson Aadhaar in email body.zip ➝ /data/Aadhaar/Input/2025-07-23/8661739_8661610_8661379_Samson Aadhaar in email body.zip
+2025-07-23 18:52:10,942 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661740_8661609_8661380_Update ID proof_Q230000784927.zip
+2025-07-23 18:52:10,943 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661740_8661609_8661380_Update ID proof_Q230000784927.zip ➝ /data/Aadhaar/Input/2025-07-23/8661740_8661609_8661380_Update ID proof_Q230000784927.zip
+2025-07-23 18:52:10,951 - INFO - sql_server_handler.py:335 - Inserted 5 file records into files table.
+2025-07-23 18:52:10,953 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:52:10,954 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:52:10,954 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_3_2025-07-23_18-52-07_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_3_2025-07-23_18-52-07_2025_07_23.csv
+2025-07-23 18:52:10,954 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:52:10,954 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:52:10,962 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:10,964 - INFO - main.py:54 - Processing batch 4
+2025-07-23 18:52:10,970 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:10,972 - INFO - main.py:61 - Calculated batch size: 5
+2025-07-23 18:52:10,978 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:10,990 - INFO - sql_server_handler.py:204 - Batch 4: Exported template to /data/UAT_Utility/Utilities/BulkDownload/XLSX/export_batch_4_2025-07-23_18-52-10.xlsx
+2025-07-23 18:52:10,991 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/run.sh
+2025-07-23 18:52:12,345 - INFO - bat_handler.py:13 - Running batch file: /data/UAT_Utility/Utilities/BulkDownloadORLogic/DocumentDownloadDMS-Utility/Script/trimfile.sh
+2025-07-23 18:52:14,627 - INFO - sql_server_handler.py:249 - Read CSV successfully, shape: (5, 13)
+2025-07-23 18:52:14,646 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:14,648 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661738_8661611_8661378_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:14,650 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661738_8661611_8661378_Samson Aadhaar in PDF attachment.zip ➝ /data/Aadhaar/Input/2025-07-23/8661738_8661611_8661378_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:14,651 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661736_8661613_8661329_Samson Aadhaar in email body.zip
+2025-07-23 18:52:14,652 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661736_8661613_8661329_Samson Aadhaar in email body.zip ➝ /data/Aadhaar/Input/2025-07-23/8661736_8661613_8661329_Samson Aadhaar in email body.zip
+2025-07-23 18:52:14,653 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661737_8661612_8661330_Update ID proof_Q230000784927.zip
+2025-07-23 18:52:14,655 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661737_8661612_8661330_Update ID proof_Q230000784927.zip ➝ /data/Aadhaar/Input/2025-07-23/8661737_8661612_8661330_Update ID proof_Q230000784927.zip
+2025-07-23 18:52:14,656 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661735_8661614_8661325_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:14,657 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661735_8661614_8661325_Samson Aadhaar in PDF attachment.zip ➝ /data/Aadhaar/Input/2025-07-23/8661735_8661614_8661325_Samson Aadhaar in PDF attachment.zip
+2025-07-23 18:52:14,658 - INFO - sql_server_handler.py:282 - Exact file path: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661734_POAImage.jpeg
+2025-07-23 18:52:14,659 - INFO - file_handler.py:157 - Moved: /data/UAT_Utility/Utilities/BulkDownload/DOWNLOAD/8661734_POAImage.jpeg ➝ /data/Aadhaar/Input/2025-07-23/8661734_POAImage.jpeg
+2025-07-23 18:52:14,660 - INFO - sql_server_handler.py:335 - Inserted 5 file records into files table.
+2025-07-23 18:52:14,662 - INFO - sql_server_handler.py:314 - Download statuses updated and files recorded successfully.
+2025-07-23 18:52:14,662 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS
+2025-07-23 18:52:14,663 - INFO - file_handler.py:48 - Moved: /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/export_batch_4_2025-07-23_18-52-10_2025_07_23.csv ➝ /data/UAT_Utility/Utilities/BulkDownload/SUCCESS/processed_files/export_batch_4_2025-07-23_18-52-10_2025_07_23.csv
+2025-07-23 18:52:14,663 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/REJECT
+2025-07-23 18:52:14,664 - INFO - file_handler.py:21 - Processing folder: /data/UAT_Utility/Utilities/BulkDownload/XLSX
+2025-07-23 18:52:14,671 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:14,673 - INFO - main.py:54 - Processing batch 5
+2025-07-23 18:52:14,680 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:14,682 - INFO - main.py:61 - Calculated batch size: 0
+2025-07-23 18:52:14,690 - INFO - sql_server_handler.py:25 - Connected to SQL Server successfully.
+2025-07-23 18:52:14,693 - INFO - sql_server_handler.py:181 - No records found in batch 5.

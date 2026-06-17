@@ -1,0 +1,12 @@
+2025-07-28 13:07:29,108 - INFO - Output creation process started.
+2025-07-28 13:07:29,112 - ERROR - [update_process_details] Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 13:07:29,112 - ERROR - [get_process_details] Failed to get process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 13:07:29,139 - INFO - No files found.
+2025-07-28 13:07:29,140 - ERROR - [update_process_details] Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 13:07:29,140 - INFO - Output creation process completed.
+2025-07-28 13:10:35,424 - INFO - Output creation process started.
+2025-07-28 13:10:35,470 - INFO - No files found.
+2025-07-28 13:10:35,476 - INFO - Output creation process completed.
+2025-07-28 13:12:22,289 - INFO - Output creation process started.
+2025-07-28 13:12:22,328 - INFO - No files found.
+2025-07-28 13:12:22,332 - INFO - Output creation process completed.

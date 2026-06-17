@@ -1,0 +1,46 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[files]    Script Date: 10/28/2025 11:11:07 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[files](
+	[id] [int] IDENTITY(21,1) NOT NULL,
+	[file_name] [nvarchar](255) NOT NULL,
+	[file_path] [nvarchar](500) NOT NULL,
+	[output_file_path] [nvarchar](500) NULL,
+	[total_pages] [int] NOT NULL,
+	[uploaded_by] [nvarchar](100) NOT NULL,
+	[processing_status] [nvarchar](20) NULL,
+	[processing_time] [decimal](28, 6) NULL,
+	[Upload_Status] [nvarchar](45) NULL,
+	[UploadedOn] [datetime] NULL,
+	[uploaded_at] [datetime2](0) NOT NULL,
+	[downloaded_on] [datetime2](0) NULL,
+	[processing_type] [nvarchar](10) NOT NULL,
+	[purged_on] [datetime2](0) NULL,
+	[purged_status] [nvarchar](10) NOT NULL,
+	[documentindex] [bigint] NULL,
+	[reference_id] [nvarchar](50) NULL,
+	[todid] [nvarchar](50) NULL,
+	[Ndocumentindex] [bigint] NULL,
+	[PGlobalID] [nvarchar](50) NULL,
+	[GlobalID] [nvarchar](50) NULL,
+	[documentID] [nvarchar](50) NULL,
+	[imageIndex] [nvarchar](50) NULL,
+	[DeleteStatus] [nvarchar](50) NULL,
+	[DeletedTimestamp] [nvarchar](50) NULL,
+	[ProcessingCount] [int] NULL,
+	[ProcessStartOn] [datetime] NULL,
+ CONSTRAINT [PK_files_id] PRIMARY KEY CLUSTERED 
+(
+	[id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+

@@ -1,0 +1,76 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[UpdateFilesFromExtractionDetails]    Script Date: 10/28/2025 10:34:16 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+ALTER PROCEDURE [dbo].[UpdateFilesFromExtractionDetails]
+AS
+BEGIN
+    SET NOCOUNT ON;
+    -- Suppresses warnings like "Null value is eliminated" from being treated as errors
+    SET ANSI_WARNINGS OFF;
+
+    UPDATE extractionDetails SET outputFilePrepration = 'Not Applicable'
+    WHERE maskingStatus = 'Aadhar found' AND processingStatus = 'Aadhaar Not Found';
+
+    -- First main update for ZIP/MSG files
+    UPDATE f
+    SET
+        f.processing_status = 'Zip',
+        f.processing_time = agg.totalProcessingTime,
+        f.total_pages = agg.totalPages
+    FROM files f
+    INNER JOIN (
+        SELECT
+            ed.orginalFileName,
+            SUM(
+                ISNULL(TRY_CAST(ed.extractionProcessingTime AS DECIMAL(18, 4)), 0) +
+                ISNULL(TRY_CAST(ed.identificationProcessingTime AS DECIMAL(18, 4)), 0) +
+                ISNULL(TRY_CAST(ed.maskingProcessTime AS DECIMAL(18, 4)), 0) +
+                ISNULL(TRY_CAST(ed.outputProcessingTime AS DECIMAL(18, 4)), 0)
+            ) AS totalProcessingTime,
+            SUM(ISNULL(ed.pageCount, 0)) AS totalPages
+        FROM extractiondetails ed
+        -- CORRECTED LOGIC: Grouping only by orginalFileName for a correct total
+        GROUP BY ed.orginalFileName
+        HAVING
+            -- All file parts under this orginalFileName must meet criteria
+            COUNT(*) = COUNT(CASE
+                                WHEN ed.maskingStatus IN ('Aadhar found', 'Aadhar not found')
+                                AND ed.outputFilePrepration IN ('Completed', 'Not Applicable')
+                                AND ed.processingStatus IN ('Completed', 'Not Applicable', 'Aadhaar Not Found')
+                                THEN 1
+                            END)
+            -- At least one file must have Aadhaar found
+            AND SUM(CASE WHEN ed.maskingStatus = 'Aadhar found' THEN 1 ELSE 0 END) >= 1
+    ) agg ON LTRIM(f.file_name) = LTRIM(agg.orginalFileName)
+    WHERE (f.file_name LIKE '%.zip' OR f.file_name LIKE '%.msg')
+      AND f.processing_status = 'Queued'
+      AND f.Upload_Status IS NULL
+      AND f.DeleteStatus IS NULL;
+
+    -- Second update for other file types
+    UPDATE f
+    SET
+        f.output_file_path = ed.outputFilePath,
+        f.processing_status =
+            CASE
+                WHEN ed.maskingStatus = 'Aadhar found' THEN 'Completed'
+                WHEN ed.maskingStatus = 'Aadhar not found' THEN 'No Aadhar Found'
+                ELSE f.processing_status
+            END
+    FROM files f
+    INNER JOIN extractiondetails ed ON f.id = ed.fileId
+    WHERE f.file_name NOT LIKE '%.zip'
+      AND f.file_name NOT LIKE '%.msg'
+      AND f.processing_status = 'Queued'
+      AND ed.OutputFilePath IS NOT NULL
+      AND ed.outputFilePrepration IN ('Completed', 'Not Applicable')
+      AND ed.maskingStatus IN ('Aadhar found', 'Aadhar not found');
+
+    -- Restore the default setting
+    SET ANSI_WARNINGS ON;
+END

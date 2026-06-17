@@ -1,0 +1,22 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[Document_Download_Status]    Script Date: 10/28/2025 11:07:29 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Document_Download_Status](
+	[DID] [bigint] IDENTITY(1,1) NOT NULL,
+	[Extract_Date] [nvarchar](50) NULL,
+	[Extract_Status] [nvarchar](50) NULL,
+ CONSTRAINT [PK_Document_Download_Status] PRIMARY KEY CLUSTERED 
+(
+	[DID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+

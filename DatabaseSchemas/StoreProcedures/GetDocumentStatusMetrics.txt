@@ -1,0 +1,50 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[GetDocumentStatusMetrics]    Script Date: 10/28/2025 10:15:58 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+ALTER   PROCEDURE [dbo].[GetDocumentStatusMetrics]
+    @fromDate DATE,
+    @toDate DATE
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+		
+		CAST(B.uploaded_at AS DATE) AS UploadDate,
+
+        SUM(CASE WHEN A.fileId = B.id THEN 1 ELSE 0 END) AS TotalCount,
+        SUM(CASE WHEN LOWER(A.identificationStatus) NOT LIKE '%yet%' THEN 1 ELSE 0 END) AS IdentificationCompleted,
+        SUM(CASE WHEN LOWER(A.identificationStatus) LIKE '%yet%' THEN 1 ELSE 0 END) AS IdentificationPending,
+        SUM(CASE WHEN A.identificationStatus = 'Failed' THEN 1 ELSE 0 END) AS IdentificationFailed,
+        SUM(CASE WHEN A.maskingStatus = 'Aadhar found' THEN 1 ELSE 0 END) AS IdentificationAadhaarFound,
+        SUM(CASE WHEN A.maskingStatus = 'Aadhar not found' THEN 1 ELSE 0 END) AS IdentificationAadhaarNotFound,
+        SUM(CASE WHEN A.maskingStatus = 'Failed' THEN 1 ELSE 0 END) AS IdentificationAadhaarFailed,
+
+        SUM(CASE WHEN A.processingStatus = 'Completed' THEN 1 ELSE 0 END) AS MaskingAadhaarFound,
+        SUM(CASE WHEN A.processingStatus = 'Aadhaar Not Found' THEN 1 ELSE 0 END) AS MaskingAadhaarNotFound,
+        SUM(CASE WHEN A.maskingStatus = 'Aadhar found' THEN 1 ELSE 0 END) 
+            - SUM(CASE WHEN A.processingStatus IN ('Completed', 'Aadhaar Not Found') THEN 1 ELSE 0 END) AS MaskingPending,
+        SUM(CASE WHEN A.processingStatus = 'Failed' THEN 1 ELSE 0 END) AS MaskingFailed,
+
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.Upload_Status = 'Completed' AND B.processing_status = 'Completed' THEN 1 ELSE 0 END) AS UploadCompleted,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.Upload_Status IS NULL AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') THEN 1 ELSE 0 END) AS UploadPending,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.Upload_Status = 'Failed' AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') THEN 1 ELSE 0 END) AS UploadFailed,
+
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.DeleteStatus = 'Completed' THEN 1 ELSE 0 END) AS DeleteCompleted,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.DeleteStatus IS NULL AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') AND B.Upload_Status <> 'Failed' THEN 1 ELSE 0 END) AS DeletePending,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.DeleteStatus = 'Failed' AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') THEN 1 ELSE 0 END) AS DeleteFailed,
+
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.purged_status = 'Purged' THEN 1 ELSE 0 END) AS PurgeCompleted,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.purged_status = 'Not Purged' AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') AND B.Upload_Status <> 'Failed' THEN 1 ELSE 0 END) AS PurgePending,
+        SUM(CASE WHEN A.processingStatus = 'Completed' AND B.purged_status = 'Failed' AND (B.processing_status = 'Completed' OR B.processing_status = 'Queued') AND B.Upload_Status <> 'Failed' THEN 1 ELSE 0 END) AS PurgeFailed
+
+    FROM extractiondetails A
+    JOIN files B ON A.fileId = B.id
+    WHERE CAST(B.uploaded_at AS DATE) BETWEEN @fromDate AND @toDate
+	GROUP BY CAST(B.uploaded_at AS DATE)
+    ORDER BY CAST(B.uploaded_at AS DATE);
+END

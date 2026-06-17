@@ -1,0 +1,56 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[extractionDetails]    Script Date: 10/28/2025 11:09:34 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[extractionDetails](
+	[id] [int] IDENTITY(1,1) NOT NULL,
+	[orginalFileName] [nvarchar](255) NULL,
+	[extractedFileName] [nvarchar](255) NULL,
+	[extractedOn] [datetime] NULL,
+	[extractionProcessingTime] [nvarchar](20) NULL,
+	[imageArray] [nvarchar](max) NULL,
+	[identificationStatus] [nvarchar](50) NULL,
+	[identifiedOn] [datetime] NULL,
+	[identificationProcessingTime] [nvarchar](20) NULL,
+	[binaryFilePath] [nvarchar](500) NULL,
+	[maskingStatus] [nvarchar](50) NULL,
+	[maskedOn] [datetime] NULL,
+	[maskingProcessTime] [nvarchar](20) NULL,
+	[outputFilePrepration] [nvarchar](50) NULL,
+	[outputFileGeneratedTime] [datetime] NULL,
+	[outputProcessingTime] [nvarchar](20) NULL,
+	[pageCount] [int] NULL,
+	[fileId] [int] NULL,
+	[extractedFilePath] [nvarchar](500) NULL,
+	[outputFilePath] [varchar](500) NULL,
+	[pickleInputPath] [varchar](500) NULL,
+	[pickleOutputPath] [varchar](500) NULL,
+	[processingStatus] [nvarchar](500) NULL,
+	[uploadStatus] [nvarchar](50) NULL,
+	[uploadedOn] [datetime] NULL,
+	[deleteStatus] [nvarchar](50) NULL,
+	[deleteOn] [datetime] NULL,
+	[reference_id] [nvarchar](50) NULL,
+	[todid] [nvarchar](50) NULL,
+	[NdocumentIndex] [bigint] NULL,
+	[PGlobalID] [nvarchar](50) NULL,
+	[GlobalID] [nvarchar](50) NULL,
+	[documentID] [nvarchar](50) NULL,
+	[imageIndex] [nvarchar](50) NULL,
+	[purgedStatus] [nvarchar](50) NULL,
+	[purgedOn] [datetime] NULL,
+	[workers] [nvarchar](100) NULL,
+ CONSTRAINT [PK_extractionDetails] PRIMARY KEY CLUSTERED 
+(
+	[id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+
+GO
+

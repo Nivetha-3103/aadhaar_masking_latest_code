@@ -1,0 +1,6 @@
+2025-07-23 19:02:04,678 - ERROR - Failed to fetch pending files: (pyodbc.ProgrammingError) ('42S22', "[42S22] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Invalid column name 'processing_count'. (207) (SQLExecDirectW)")
+[SQL: SELECT TOP 1 dbo.files.id AS dbo_files_id, dbo.files.file_name AS dbo_files_file_name, dbo.files.file_path AS dbo_files_file_path, dbo.files.output_file_path AS dbo_files_output_file_path, dbo.files.total_pages AS dbo_files_total_pages, dbo.files.uploaded_by AS dbo_files_uploaded_by, dbo.files.processing_status AS dbo_files_processing_status, dbo.files.processing_time AS dbo_files_processing_time, dbo.files.uploaded_at AS dbo_files_uploaded_at, dbo.files.downloaded_on AS dbo_files_downloaded_on, dbo.files.processing_type AS dbo_files_processing_type, dbo.files.purged_on AS dbo_files_purged_on, dbo.files.purged_status AS dbo_files_purged_status, dbo.files.processing_count AS dbo_files_processing_count, dbo.files.[DeleteStatus] AS [dbo_files_DeleteStatus], dbo.files.documentindex AS dbo_files_documentindex, dbo.files.[Upload_Status] AS [dbo_files_Upload_Status], dbo.files.[ProcessStartOn] AS [dbo_files_ProcessStartOn] 
+FROM dbo.files 
+WHERE lower(dbo.files.processing_status) = ? ORDER BY dbo.files.id DESC]
+[parameters: ('pending',)]
+(Background on this error at: https://sqlalche.me/e/20/f405)

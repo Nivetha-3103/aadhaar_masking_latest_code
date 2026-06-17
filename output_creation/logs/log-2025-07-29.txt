@@ -1,0 +1,7 @@
+2025-07-29 10:44:37,381 - INFO - Output creation process started.
+2025-07-29 10:44:37,413 - INFO - Memory usage is high (89.4%). Taking action...
+2025-07-29 10:44:37,417 - INFO - Output creation process completed.
+2025-07-29 16:33:11,698 - INFO - Output creation process started.
+2025-07-29 16:33:11,731 - INFO - Memory usage is normal (10.3%).
+2025-07-29 16:33:11,745 - INFO - No files found.
+2025-07-29 16:33:11,749 - INFO - Output creation process completed.

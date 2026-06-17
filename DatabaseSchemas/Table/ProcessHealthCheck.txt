@@ -1,0 +1,40 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[ProcessHealthCheck]    Script Date: 10/28/2025 11:12:40 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[ProcessHealthCheck](
+	[Id] [int] IDENTITY(1,1) NOT NULL,
+	[ProcessName] [nvarchar](100) NOT NULL,
+	[ProcessLimits] [bigint] NULL,
+	[GetLimits] [bigint] NULL,
+	[ProcessDescription] [nvarchar](255) NULL,
+	[Status] [nvarchar](50) NULL,
+	[IsCritical] [bit] NULL,
+	[Action] [nvarchar](255) NULL,
+	[CreatedOn] [datetime] NULL,
+	[UpdatedOn] [datetime] NULL,
+	[ServerName] [nvarchar](100) NULL,
+	[ScheduleDate] [nvarchar](200) NULL,
+ CONSTRAINT [PK_ProcessHealthCheck] PRIMARY KEY CLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+
+ALTER TABLE [dbo].[ProcessHealthCheck] ADD  CONSTRAINT [DF_ProcessHealthCheck_IsCritical]  DEFAULT ((0)) FOR [IsCritical]
+GO
+
+ALTER TABLE [dbo].[ProcessHealthCheck] ADD  CONSTRAINT [DF_ProcessHealthCheck_CreatedOn]  DEFAULT (getdate()) FOR [CreatedOn]
+GO
+
+ALTER TABLE [dbo].[ProcessHealthCheck] ADD  CONSTRAINT [DF_ProcessHealthCheck_UpdatedOn]  DEFAULT (getdate()) FOR [UpdatedOn]
+GO
+

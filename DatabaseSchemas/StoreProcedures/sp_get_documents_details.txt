@@ -1,0 +1,127 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[sp_get_documents_details]    Script Date: 10/28/2025 10:32:36 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+ALTER PROCEDURE [dbo].[sp_get_documents_details]
+    @fromDate DATE,
+    @toDate DATE,
+    @refTable NVARCHAR(100),    -- 'documents', 'files', 'extractionDetails'
+    @filterType NVARCHAR(50)    -- 'all', 'claim', 'proposal', 'others', 'policy'
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @refTable = 'extractionDetails'
+    BEGIN
+        SELECT 
+            d.documentindex              AS DocumentIndex, 
+            d.ProposalNumber             AS ProposalNumber, 
+            d.ApplicationNumber          AS ApplicationNumber,
+            d.PolicyNumber               AS PolicyNumber,
+            d.ClaimNumber                AS ClaimNumber, 
+            CONCAT(d.FileName, '.', LTRIM(RTRIM(d.FileExtension))) AS FileName, 
+            d.DocumentType               AS DocumentType, 
+            d.SourceSystem               AS SourceSystem, 
+            d.DownloadStatus             AS DownloadStatus, 
+            f.processing_status          AS FileProcessingStatus, 
+            f.Upload_Status              AS FileUploadStatus, 
+            f.DeleteStatus               AS FileDeleteStatus, 
+            'Completed'                  AS ExtractionStatus,
+            e.maskingStatus              AS MaskingStatus, 
+            e.processingStatus           AS ExtractionProcessingStatus, 
+            e.outputFilePrepration       AS OutputFilePreparationStatus,
+            e.purgedStatus               AS PurgedStatus
+        FROM documents AS d
+        CROSS APPLY (
+            SELECT TOP 1 * 
+            FROM files f 
+            WHERE f.documentindex = d.documentindex
+        ) f
+        CROSS APPLY (
+            SELECT TOP 1 * 
+            FROM extractionDetails e
+            WHERE e.fileId = f.id
+        ) e
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND d.documentindex IN (SELECT f1.documentindex FROM files f1)
+          AND f.id IN (SELECT e1.fileId FROM extractionDetails e1)
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          );
+    END
+    ELSE IF @refTable = 'files'
+    BEGIN
+        SELECT 
+            d.documentindex              AS DocumentIndex, 
+            d.ProposalNumber             AS ProposalNumber, 
+            d.ApplicationNumber          AS ApplicationNumber,
+            d.PolicyNumber               AS PolicyNumber,
+            d.ClaimNumber                AS ClaimNumber, 
+            CONCAT(d.FileName, '.', LTRIM(RTRIM(d.FileExtension))) AS FileName, 
+            d.DocumentType               AS DocumentType, 
+            d.SourceSystem               AS SourceSystem, 
+            d.DownloadStatus             AS DownloadStatus, 
+            f.processing_status          AS FileProcessingStatus, 
+            f.Upload_Status              AS FileUploadStatus, 
+            f.DeleteStatus               AS FileDeleteStatus,
+            CAST(NULL AS NVARCHAR(100))  AS ExtractionStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS MaskingStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS ExtractionProcessingStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS OutputFilePreparationStatus,
+            CAST(NULL AS NVARCHAR(100))  AS PurgedStatus
+        FROM documents AS d
+        CROSS APPLY (
+            SELECT TOP 1 * 
+            FROM files f 
+            WHERE f.documentindex = d.documentindex
+        ) f
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND d.documentindex IN (SELECT f1.documentindex FROM files f1)
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          );
+    END
+    ELSE IF @refTable = 'documents'
+    BEGIN
+        SELECT 
+            d.documentindex              AS DocumentIndex, 
+            d.ProposalNumber             AS ProposalNumber, 
+            d.ApplicationNumber          AS ApplicationNumber,
+            d.PolicyNumber               AS PolicyNumber,
+            d.ClaimNumber                AS ClaimNumber, 
+            CONCAT(d.FileName, '.', LTRIM(RTRIM(d.FileExtension))) AS FileName, 
+            d.DocumentType               AS DocumentType, 
+            d.SourceSystem               AS SourceSystem, 
+            d.DownloadStatus             AS DownloadStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS ExtractionStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS FileProcessingStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS FileUploadStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS FileDeleteStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS MaskingStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS ExtractionProcessingStatus, 
+            CAST(NULL AS NVARCHAR(100))  AS OutputFilePreparationStatus,
+            CAST(NULL AS NVARCHAR(100))  AS PurgedStatus
+        FROM documents AS d
+        WHERE CAST(d.UploadDate AS DATE) BETWEEN @fromDate AND @toDate
+          AND d.documentindex IN (SELECT f1.documentindex FROM files f1)
+          AND (
+                @filterType = 'all'
+                OR (@filterType = 'claim' AND d.ClaimNumber IS NOT NULL)
+                OR (@filterType = 'proposal' AND d.ProposalNumber IS NOT NULL)
+                OR (@filterType = 'policy' AND d.PolicyNumber IS NOT NULL)
+                OR (@filterType = 'others' AND d.ClaimNumber IS NULL AND d.ProposalNumber IS NULL AND d.PolicyNumber IS NULL)
+          );
+    END
+END

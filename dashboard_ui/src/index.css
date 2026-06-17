@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Anek Latin";
+  src: url("/font/AnekLatin-VariableFont_wdth_wght.ttf")
+    format("truetype");
+}
+
+body {
+  font-family: "Anek Latin", sans-serif;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.ant-radio-button-wrapper-checked {
+  background-color: #c91429 !important;
+  border-color: #c91429 !important;
+  color: #fff !important;
+}
+
+/* .ant-radio-button-wrapper {
+  color: #c91429 !important;
+} */
+
+/* .ag-theme-alpine .ag-row-hover {
+  background-color: #d6cece !important;
+} */
+
+.border-dashed-animate {
+  border-style: dashed;
+  border-width: 2px;
+  border-color: #d1d5db;
+  background-image: linear-gradient(90deg, transparent 50%, #d1d5db 50%);
+  background-size: 10px 100%;
+  animation: moveDash 1s linear infinite;
+}
+
+@keyframes dash-circulate {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -30;
+  }
+}
+
+.animate-dash {
+  animation: dash-circulate 2s linear infinite;
+}
+
+@keyframes dash-circulate-left {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 40;
+  }
+}
+
+.animate-dash-left {
+  animation: dash-circulate-left 2s linear infinite;
+}
+
+@keyframes pulse-light {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.03) rotate(2deg);
+    opacity: 0.15;
+  }
+}
+
+.animate-pulse-light {
+  animation: pulse-light 4s infinite ease-in-out;
+}
+
+.background-container {
+  min-height: 100vh;
+  background-image: url("./assets/images/image/JPG/Background.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .background-container {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .background-container {
+    padding: 2rem;
+  }
+}
+
+.ant-btn-primary {
+  background-color: #c91429 !important;
+  border-color: #c91429 !important;
+  color: #fff !important;
+}
+
+.anticon-close {
+  display: none !important;
+}

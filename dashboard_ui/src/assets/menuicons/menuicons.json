@@ -1,0 +1,25 @@
+{
+  "menuicons": [
+    {
+      "icon": "LayoutDashboard",
+      "name": "Dashboard",
+      "to": "/dashboard",
+      "pagetitle": "Dashboard Overview",
+      "subtitle": "Overview"
+    },
+    {
+      "icon": "FolderClosed",
+      "name": "Documents",
+      "to": "/documents",
+      "pagetitle": "Document Details",
+      "subtitle": "Documents"
+    },
+    {
+      "icon": "CalendarDays",
+      "name": "Batch",
+      "to": "/monthwise",
+      "pagetitle": "Month wise Details",
+      "subtitle": "Month Wise"
+    }
+  ]
+}

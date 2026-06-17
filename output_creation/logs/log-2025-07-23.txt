@@ -1,0 +1,13 @@
+2025-07-23 20:14:57,911 - INFO - Output creation process started.
+2025-07-23 20:14:57,940 - INFO - Filename: 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf Filepath: /data/Aadhaar/extracted_files/2025-07-23/8661757_8661757_8659379_Aadhaar Card Different Angles.pdf
+2025-07-23 20:14:58,004 - ERROR - Attempt 1 failed for file 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf: stat: path should be string, bytes, os.PathLike or integer, not NoneType
+2025-07-23 20:15:58,005 - INFO - Filename: 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf Filepath: /data/Aadhaar/extracted_files/2025-07-23/8661757_8661757_8659379_Aadhaar Card Different Angles.pdf
+2025-07-23 20:15:58,045 - ERROR - Attempt 2 failed for file 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf: stat: path should be string, bytes, os.PathLike or integer, not NoneType
+2025-07-23 20:16:57,103 - INFO - Output creation process completed.
+2025-07-23 20:23:50,740 - INFO - Output creation process started.
+2025-07-23 20:23:50,771 - INFO - No files found.
+2025-07-23 20:23:50,771 - INFO - Output creation process completed.
+2025-07-23 20:25:45,771 - INFO - Output creation process started.
+2025-07-23 20:25:45,799 - INFO - Filename: 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf Filepath: /data/Aadhaar/extracted_files/2025-07-23/8661757_8661757_8659379_Aadhaar Card Different Angles.pdf
+2025-07-23 20:25:46,185 - INFO - Completed for file Name: 8661757_8661757_8659379_Aadhaar Card Different Angles.pdf in 0.38 seconds
+2025-07-23 20:25:46,186 - INFO - Output creation process completed.

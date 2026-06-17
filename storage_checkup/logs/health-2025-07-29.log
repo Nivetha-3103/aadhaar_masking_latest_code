@@ -1,0 +1,30 @@
+2025-07-29 17:00:53,429 - INFO - Initialized: Download (Limit=1000, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Extraction (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Workers (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Identification (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Middleware (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Output Creation (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Upload (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Health Checkup (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: CPU Utilization (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Memory Utilization (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,430 - INFO - Initialized: Zip (Limit=100, Server=ABHINXAADUAPPDB)
+2025-07-29 17:00:53,440 - ERROR - Health check failed: cannot unpack non-iterable float object
+Traceback (most recent call last):
+  File "/data/workflow_v2/storage_checkup/storage_main.py", line 198, in perform_health_check
+    cpu, memory = get_cpu_memory()
+    ^^^^^^^^^^^
+TypeError: cannot unpack non-iterable float object
+2025-07-29 17:03:45,022 - INFO - Initialization skipped: table already has data.
+2025-07-29 17:03:45,023 - ERROR - Health check failed: module 'psutil' has no attribute 'cpu_precent'
+Traceback (most recent call last):
+  File "/data/workflow_v2/storage_checkup/storage_main.py", line 199, in perform_health_check
+    cpu, memory = get_cpu_memory()
+                  ^^^^^^^^^^^^^^^^
+  File "/data/workflow_v2/storage_checkup/storage_main.py", line 119, in get_cpu_memory
+    cpu = psutil.cpu_precent(interval=1)
+          ^^^^^^^^^^^^^^^^^^
+AttributeError: module 'psutil' has no attribute 'cpu_precent'
+2025-07-29 17:04:32,176 - INFO - Initialization skipped: table already has data.
+2025-07-29 17:04:33,180 - INFO - Updated CPU Utilization: 0.1% | Critical: False
+2025-07-29 17:04:33,184 - INFO - Updated Memory Utilization: 10.3% | Critical: False

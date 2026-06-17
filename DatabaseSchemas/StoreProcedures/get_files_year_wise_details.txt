@@ -1,0 +1,60 @@
+USE [abhi_mask]
+GO
+/****** Object:  StoredProcedure [dbo].[get_files_year_wise_details]    Script Date: 10/28/2025 10:14:54 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+ALTER   PROCEDURE [dbo].[get_files_year_wise_details]
+    @Year INT = NULL
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SET @Year = ISNULL(@Year, YEAR(GETDATE()));
+
+    DECLARE @Databases TABLE (DBName NVARCHAR(100));
+    INSERT INTO @Databases (DBName)
+    VALUES ('abhi_mask'), ('abhi_maskv2'), ('abhi_maskv3'), ('abhi_maskv4'), ('abhi_maskv5'), ('abhi_maskv6');
+
+    DECLARE @SQL NVARCHAR(MAX) = '';
+
+    SELECT @SQL = @SQL + '
+    SELECT 
+        ''' + DBName + ''' AS DatabaseName,
+        DATENAME(MONTH, f.uploaded_at) AS Month,
+        MONTH(f.uploaded_at) AS MonthNumber,
+        COUNT(*) AS TotalFiles,
+        COUNT(a.file_id) AS AadhaarCount,
+        COUNT(CASE WHEN f.Upload_Status = ''Completed'' THEN 1 END) AS UploadCount,
+        COUNT(CASE WHEN f.DeleteStatus = ''Completed'' THEN 1 END) AS DeleteCount
+    FROM [' + DBName + '].[dbo].[files] f
+    LEFT JOIN [' + DBName + '].[dbo].[aadhaar_occurrences] a ON f.id = a.file_id
+    WHERE f.uploaded_at >= DATEFROMPARTS(' + CAST(@Year AS NVARCHAR(4)) + ',1,1)
+      AND f.uploaded_at < DATEFROMPARTS(' + CAST(@Year + 1 AS NVARCHAR(4)) + ',1,1)
+    GROUP BY MONTH(f.uploaded_at), DATENAME(MONTH, f.uploaded_at)
+    UNION ALL'
+    FROM @Databases;
+
+    SET @SQL = LEFT(@SQL, LEN(@SQL) - LEN('UNION ALL'));
+
+    SET @SQL = '
+    WITH Combined AS (
+    ' + @SQL + '
+    )
+    SELECT 
+        ' + CAST(@Year AS NVARCHAR(4)) + ' AS Year,
+        DatabaseName,
+        Month,
+        SUM(TotalFiles) AS TotalFiles,
+        SUM(AadhaarCount) AS AadhaarCount,
+        SUM(UploadCount) AS UploadCount,
+        SUM(DeleteCount) AS DeleteCount
+    FROM Combined
+    GROUP BY DatabaseName, Month, MonthNumber
+    ORDER BY DatabaseName, MonthNumber
+    OPTION (RECOMPILE);
+    ';
+
+    EXEC sp_executesql @SQL;
+END

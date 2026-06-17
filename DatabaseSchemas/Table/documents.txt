@@ -1,0 +1,66 @@
+USE [abhi_mask]
+GO
+
+/****** Object:  Table [dbo].[documents]    Script Date: 10/28/2025 11:08:28 AM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[documents](
+	[documentindex] [int] NOT NULL,
+	[UploadDate] [datetime] NOT NULL,
+	[FileName] [nvarchar](255) NOT NULL,
+	[FileExtension] [char](32) NULL,
+	[DocumentSizeInBytes] [int] NOT NULL,
+	[NoOfPages] [int] NOT NULL,
+	[ItemIndex] [int] NOT NULL,
+	[PolicyNumber] [nvarchar](255) NULL,
+	[TemplateID] [nvarchar](255) NULL,
+	[SourceSystem] [nvarchar](255) NULL,
+	[DocumentType] [nvarchar](255) NULL,
+	[DeliveryChannel] [nvarchar](255) NULL,
+	[Description] [nvarchar](255) NULL,
+	[ClaimNumber] [nvarchar](255) NULL,
+	[ProposalNumber] [nvarchar](255) NULL,
+	[ClaimType] [nvarchar](255) NULL,
+	[MemberID] [nvarchar](255) NULL,
+	[MemberName] [nvarchar](255) NULL,
+	[CustomerID] [nvarchar](255) NULL,
+	[AgentID] [nvarchar](255) NULL,
+	[ProviderID] [nvarchar](255) NULL,
+	[CaseNumber] [nvarchar](255) NULL,
+	[MobileNumber] [nvarchar](255) NULL,
+	[Month] [nvarchar](255) NULL,
+	[Year] [nvarchar](255) NULL,
+	[ApplicationNumber] [nvarchar](255) NULL,
+	[GlobalID] [nvarchar](255) NULL,
+	[ARFNumber] [nvarchar](255) NULL,
+	[EndorsementNo] [nvarchar](255) NULL,
+	[LeadID] [nvarchar](255) NULL,
+	[Certificate_Number] [nvarchar](255) NULL,
+	[CommissionCycle] [nvarchar](255) NULL,
+	[Medical_Test_Number] [nvarchar](255) NULL,
+	[OldProposalNumber] [nvarchar](50) NULL,
+	[ActivityID] [nvarchar](255) NULL,
+	[MB_Reference_Num] [nvarchar](255) NULL,
+	[MasterPolicyNumber] [nvarchar](255) NULL,
+	[EmployeeId] [nvarchar](50) NULL,
+	[Document_uuid] [nvarchar](50) NULL,
+	[InwardNumber] [nvarchar](50) NULL,
+	[ParentFolderIndex] [int] NOT NULL,
+	[rn] [int] NULL,
+	[DownloadStatus] [nvarchar](50) NULL,
+	[ProcessingCount] [int] NULL,
+	[DownloadOn] [datetime] NULL,
+	[CreatedOn] [datetime] NULL,
+	[OriginalUploadDate] [datetime] NULL,
+ CONSTRAINT [PK_documents] PRIMARY KEY CLUSTERED 
+(
+	[documentindex] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+

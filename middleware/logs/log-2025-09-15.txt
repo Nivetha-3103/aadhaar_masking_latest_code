@@ -1,0 +1,38 @@
+2025-09-15 12:24:17,386 - INFO - Process started
+2025-09-15 12:24:17,435 - INFO - Memory usage is normal (16.9%).
+2025-09-15 12:32:27,740 - INFO - Process started
+2025-09-15 12:32:27,786 - INFO - Memory usage is normal (15.3%).
+2025-09-15 12:32:33,116 - INFO - Saved output file: /data/Aadhaar/pickle_output/8686022_8686022_8652704_266f72e41b8811f08f2337277bbd934e.pkl
+2025-09-15 12:32:33,185 - ERROR - An error occurred during processing: Instance <ExtractionDetails at 0x7f5116587f10> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+2025-09-15 12:32:52,539 - INFO - Process started
+2025-09-15 12:32:52,592 - INFO - Memory usage is normal (15.3%).
+2025-09-15 12:32:56,670 - INFO - Saved output file: /data/Aadhaar/pickle_output/8686058_8686058_8645632_PUJA QR DIS.pdf.pkl
+2025-09-15 12:32:56,714 - ERROR - An error occurred during processing: Instance <ExtractionDetails at 0x7f61c10f7ad0> is not bound to a Session; attribute refresh operation cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+2025-09-15 12:50:25,240 - INFO - Process started
+2025-09-15 12:50:25,270 - ERROR - Finally block
+2025-09-15 12:50:25,274 - ERROR - Finally block
+2025-09-15 12:50:25,293 - INFO - Memory usage is normal (15.3%).
+2025-09-15 12:50:29,448 - INFO - Saved output file: /data/Aadhaar/pickle_output/8686418_8686418_8645110_PUJA QR DIS.pdf.pkl
+2025-09-15 12:50:29,491 - ERROR - Finally block
+2025-09-15 12:50:34,516 - INFO - Saved output file: /data/Aadhaar/pickle_output/8691943_8691943_Scanned from a Xerox Multifunction Printer.pkl
+2025-09-15 12:50:34,575 - ERROR - Finally block
+2025-09-15 12:50:41,279 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692239_8692239_1112585233982.pkl
+2025-09-15 12:50:41,332 - ERROR - Finally block
+2025-09-15 12:50:46,438 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692242_8692242_5f54e6b0-3859-412a-aaa6-81a1f34af627_Aadhaar_Card_Back.pkl
+2025-09-15 12:50:46,484 - ERROR - Finally block
+2025-09-15 12:50:51,111 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692243_8692243_cef087be-11d4-4a26-a7e9-25039ff73041_Aadhaar_Card_Front.pkl
+2025-09-15 12:50:51,153 - ERROR - Finally block
+2025-09-15 12:50:56,929 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692244_8692244_1112585227135.pkl
+2025-09-15 12:50:56,978 - ERROR - Finally block
+2025-09-15 12:51:02,326 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692246_8692246_1112585227135.pkl
+2025-09-15 12:51:02,400 - ERROR - Finally block
+2025-09-15 12:51:06,653 - INFO - Saved output file: /data/Aadhaar/pickle_output/8691953_8691953_POAImage.pkl
+2025-09-15 12:51:06,699 - ERROR - Finally block
+2025-09-15 12:51:11,372 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692114_8692114_c9770bd9-b729-4ff5-87fc-1b44b446bf73_Aadhaar_Card_Back.pkl
+2025-09-15 12:51:11,416 - ERROR - Finally block
+2025-09-15 12:51:15,182 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692115_8692115_114c0260-6544-4005-8162-c600b5d80ddb_Aadhaar_Card_Front.pkl
+2025-09-15 12:51:15,235 - ERROR - Finally block
+2025-09-15 12:51:19,073 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692123_8692123_POAImage.pkl
+2025-09-15 12:51:19,117 - ERROR - Finally block
+2025-09-15 12:51:22,995 - INFO - Saved output file: /data/Aadhaar/pickle_output/8692129_8692129_POAImage.pkl
+2025-09-15 12:51:23,034 - ERROR - Finally block

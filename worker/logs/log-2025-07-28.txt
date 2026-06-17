@@ -1,0 +1,11 @@
+2025-07-28 12:22:57,662 - INFO - Fetched 10 records for 1 workers.
+2025-07-28 12:22:57,680 - INFO - Assigned record ID 1 to Worker 1
+2025-07-28 12:22:57,684 - INFO - Assigned record ID 2 to Worker 1
+2025-07-28 12:22:57,687 - INFO - Assigned record ID 3 to Worker 1
+2025-07-28 12:22:57,690 - INFO - Assigned record ID 4 to Worker 1
+2025-07-28 12:22:57,693 - INFO - Assigned record ID 5 to Worker 1
+2025-07-28 12:22:57,696 - INFO - Assigned record ID 6 to Worker 1
+2025-07-28 12:22:57,699 - INFO - Assigned record ID 7 to Worker 1
+2025-07-28 12:22:57,702 - INFO - Assigned record ID 8 to Worker 1
+2025-07-28 12:22:57,705 - INFO - Assigned record ID 9 to Worker 1
+2025-07-28 12:22:57,707 - INFO - Assigned record ID 10 to Worker 1

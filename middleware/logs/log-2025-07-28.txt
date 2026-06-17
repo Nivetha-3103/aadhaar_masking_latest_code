@@ -1,0 +1,23 @@
+2025-07-28 12:50:32,264 - INFO - Starting the process...
+2025-07-28 12:50:32,268 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:50:32,268 - ERROR - Failed to get process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:50:35,221 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660493_8660493_POAImage.pkl
+2025-07-28 12:50:35,239 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:50:37,946 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660496_8660496_POAImage.pkl
+2025-07-28 12:50:37,956 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:50:39,681 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660499_8660499_030eaf00-7ddb-44ca-a47f-48c1f64f7a3f_Proof_of_Possession_of_Aadhar.pkl
+2025-07-28 12:50:39,692 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:51:12,206 - INFO - Starting the process...
+2025-07-28 12:51:12,210 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:51:12,211 - ERROR - Failed to get process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:51:14,456 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660502_8660502_886f9829-8d13-4895-999b-30c9b6aed376_Proof_of_Possession_of_Aadhar.pkl
+2025-07-28 12:51:14,479 - ERROR - Failed to update process details: Could not locate a bind configured on mapper Mapper[ProcessHealthCheck(ProcessHealthCheck)], SQL expression or this Session.
+2025-07-28 12:55:00,950 - INFO - Starting the process...
+2025-07-28 12:56:02,954 - INFO - Starting the process...
+2025-07-28 12:58:37,344 - INFO - Starting the process...
+2025-07-28 13:02:00,931 - INFO - Starting the process...
+2025-07-28 13:06:26,009 - INFO - Starting the process...
+2025-07-28 13:06:28,029 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660502_8660502_886f9829-8d13-4895-999b-30c9b6aed376_Proof_of_Possession_of_Aadhar.pkl
+2025-07-28 13:06:30,017 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660499_8660499_030eaf00-7ddb-44ca-a47f-48c1f64f7a3f_Proof_of_Possession_of_Aadhar.pkl
+2025-07-28 13:06:33,382 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660496_8660496_POAImage.pkl
+2025-07-28 13:06:36,594 - INFO - Saved output file: /data/Aadhaar/pickle_output/8660493_8660493_POAImage.pkl
