@@ -181,32 +181,7 @@ Use the **Dashboard** (web UI) as the primary monitoring tool. It auto‑refresh
 
 ---
 
-## 7. FAQs
-
-**Q: Does the system mask the whole Aadhaar number?**
-A: It hides the middle digits, typically leaving the first and last few visible, consistent with standard Aadhaar masking. QR codes on the card are also covered.
-
-**Q: What happens to documents that don’t contain an Aadhaar?**
-A: They are still processed and passed through; they are marked “No Aadhar Found” and uploaded unchanged.
-
-**Q: Which file types are supported?**
-A: PDFs and common image formats, plus archives (ZIP/MSG/RAR/7z) which are opened first. Spreadsheets and Word documents are marked “Invalid Files” and are not masked.
-
-**Q: How long does a document take?**
-A: It depends on size and queue depth. Each stage runs about once a minute and processes a batch; a document moves stage‑by‑stage, so end‑to‑end time depends on how busy the pipeline is.
-
-**Q: Are the original documents deleted?**
-A: The original is replaced in OmniDocs by the masked version (via upload + delete), and the original upload date is preserved. Local server copies are managed by the cleanup step.
-
-**Q: Can I make the system go faster?**
-A: An administrator can increase per‑stage batch sizes and frequency, within the server’s CPU/disk limits.
-
-**Q: Is the data secure in transit between stages?**
-A: The masking request/response between the orchestrator and the masking AI service is encrypted.
-
----
-
-## 8. Troubleshooting Guide (quick reference)
+## 7. Troubleshooting Guide (quick reference)
 
 | Question | Check |
 |----------|-------|
